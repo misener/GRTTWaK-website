@@ -13,7 +13,6 @@ title: Home
     js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.6";
     fjs.parentNode.insertBefore(js, fjs);
   }(document, 'script', 'facebook-jssdk'));</script>
-
   <!-- Your embedded video player code -->
 
 
@@ -46,7 +45,6 @@ title: Home
   {% endfor %}
 
 {% endcomment %}
-
 
 <iframe frameborder="no" src="https://playlist.megaphone.fm?p=GUR5294085005&sharing=false" width="100%" height="482"></iframe>
 
