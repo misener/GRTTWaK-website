@@ -3,49 +3,6 @@ layout: default
 title: Home
 ---
 
-
-  <!-- Load Facebook SDK for JavaScript -->
-  <div id="fb-root"></div>
-  <script>(function(d, s, id) {
-    var js, fjs = d.getElementsByTagName(s)[0];
-    if (d.getElementById(id)) return;
-    js = d.createElement(s); js.id = id;
-    js.src = "//connect.facebook.net/en_US/sdk.js#xfbml=1&version=v2.6";
-    fjs.parentNode.insertBefore(js, fjs);
-  }(document, 'script', 'facebook-jssdk'));</script>
-  <!-- Your embedded video player code -->
-
-
-{% comment %}
-  {% for post in site.posts if post.categories contains 'episodes' limit:1 %}
-
-  <!-- [<img src="/images/episodes/{{ post.number }}.jpg">]({{ post.url }}) -->
-
-  <!-- <iframe frameborder="0" height="36px" scrolling="no" src="https://simplecast.com/e/{{ post.simplecast_episode_id }}?style=dark" width="100%"></iframe>
-   -->
-
-  ## Latest podcast episode: {% for post in site.posts if post.categories contains 'episodes' limit:1 %}[{{ post.city }}]({{ post.url }}){% endfor %}
-
-  <!-- <iframe src="https://art19.com/shows/grownups-read-things-they-wrote-as-kids/episodes/{{ post.art19_id }}/embed?theme=dark-custom&primary_color=%23f37749" style="width: 100%; height: 200px; border: 0 none;" scrolling="no"></iframe> -->
-
-  <iframe frameborder="no" height="200" scrolling="no" src="https://player.megaphone.fm/{{ post.megaphone_uid }}?sharing=false" width="100%"></iframe>
-
-  <!-- <div id="episodes-page-{{ page.number }}"
-       class="art19-web-player awp-medium awp-theme-dark-custom"
-       data-episode-id="{{ post.art19_id }}"
-       data-primary-color="#f37749"
-       data-emit-events="true"
-  	 data-bt-series-id="a160bd44-67e2-11e7-b61d-0e6e2408d686"
-  	 data-bt-guid={% if post.guid %}"{{ post.guid }}"{% else %}"{{ post.art19_id }}"{% endif %}
-       data-bt-episode-title="{{ post.number }}: &quot;{{ post.quote }}&quot; ({{ post.city }})"
-       data-bt-episode-author="Grownups Read Things They Wrote as Kids"
-       ></div> -->
-
-  {{ post.excerpt}}
-  {% endfor %}
-
-{% endcomment %}
-
 <iframe height="480px" width="100%" frameborder="no" scrolling="no" seamless src="https://player.simplecast.com/5d1adc08-3e27-4413-88fc-03d5132aa478?dark=false&show=true"></iframe>
 
 Listen in your [favourite podcast app](/podcast/):
