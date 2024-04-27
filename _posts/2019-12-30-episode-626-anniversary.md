@@ -7,6 +7,7 @@ permalink: /episode/626/
 simplecast_episode_id: XXXX
 art19_id: XXXX
 megaphone_uid: GUR6293086679
+simplecast_uid: a080dd10-17ad-4b58-8a3f-325450cb08ef
 
 episode_link_apple: 
 episode_link_spotify: 
