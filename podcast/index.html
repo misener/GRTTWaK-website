@@ -70,7 +70,12 @@ redirect_from:
     <span class="post-date">{{ post.date | date_to_string }}</span>
 
 
-    {% if post.megaphone_uid %}
+    {% if post.simplecast_uid %}
+
+    <iframe height="200px" width="100%" frameborder="no" scrolling="no" seamless
+      src="https://player.simplecast.com/{{ post.simplecast_uid }}?dark=false"></iframe>
+
+    {% elsif post.megaphone_uid %}
 
     <iframe frameborder="no" height="200" scrolling="no" src="https://player.megaphone.fm/{{ post.megaphone_uid }}"
       width="100%"></iframe>
