@@ -13,6 +13,7 @@ permalink: /episode/505/
 quote: Orange juice douche
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 49b26071-e169-44f6-89f7-8dc357d22912
 ---
 
 Ryan gets in a fight, Adelade describes a very special dog, Freddie reads from his DeadJournal, and much more. Recorded live at the Tranzac Club in Toronto.

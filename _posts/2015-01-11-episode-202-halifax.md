@@ -10,6 +10,7 @@ quote: My hand was all the way on her butt
 redirect_from: /2015/01/episode-202-hand-way-butt-halifax/
 season: 2
 simplecast_episode_id: 27710
+simplecast_uid: eb1e0704-9208-423b-be76-9a81b97cc3ac
 ---
 
 Dead chickens, embarrassing erections, and a childhood overdose of vitamin C. Recorded live at The Company House in Halifax, Nova Scotia.

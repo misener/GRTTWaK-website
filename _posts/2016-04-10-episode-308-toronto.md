@@ -10,6 +10,7 @@ permalink: /episode/308/
 quote: Nothing is sexier than teamwork
 season: 3
 simplecast_episode_id: 35013
+simplecast_uid: e75c25bb-2d8c-42b7-b73b-bf714557fecf
 ---
 
 Heather and Bianca share dating advice, Josh reads Zelda-themed short fiction, Mary Jean almost gets stood up, and much more. Recorded live at the [Tranzac Club](http://www.tranzac.org/) in Toronto, ON.

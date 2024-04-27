@@ -10,6 +10,7 @@ quote: Today is breeding day
 redirect_from: /2015/07/episode-216-today-is-breeding-day-charlottetown/
 season: 2
 simplecast_episode_id: 27724
+simplecast_uid: 90c52953-c92c-40d4-94f4-ffbaf8cc60e5
 ---
 
 Poetry about the female reproductive system, a violent Easter story, and accidental animal erotica. Recorded live at The Guild in Charlottetown, PE.

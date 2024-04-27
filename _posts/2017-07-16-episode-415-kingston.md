@@ -10,6 +10,7 @@ permalink: /episode/415/
 quote: Single and ready to mingle
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: b82f2440-89d0-4f9b-b188-8c4197d55acd
 ---
 
 Elizabeth faces a betrayal, Nitica disagrees with the President of India, Nathan searches for loopholes, and much more. Recorded live at the Registry Theatre in Kitchener, ON.

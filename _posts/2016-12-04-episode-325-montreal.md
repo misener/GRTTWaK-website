@@ -10,6 +10,7 @@ permalink: /episode/325/
 quote: Search my remains for more answers
 season: 3
 simplecast_episode_id: 54401
+simplecast_uid: 9111f8e4-200e-47ce-bffc-0ce521e0a9ea
 ---
 
 Jon runs away from home, Simon runs away from a drug rehab program, Kristen critiques Shakespeare, and much more. Recorded live at [La Sala Rossa](http://lasalarossa.com) in Montréal.

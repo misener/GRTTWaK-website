@@ -13,6 +13,7 @@ permalink: /episode/519/
 quote: P.S. I only love you for your money
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: d9466fdc-117b-469f-a1c5-b0c8abd59607
 ---
 
 Trisha writes an "ode to Steve," Kate compares sex to pizza, Jennifer argues about her phone curfew, and much more. Recorded live at  in St. Albert.

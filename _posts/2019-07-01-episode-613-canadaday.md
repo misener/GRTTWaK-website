@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 613
-quote: "The Great White North"
-city: Canada Day special 🇨🇦
-permalink: /episode/613/
-simplecast_episode_id: XXXX
 art19_id: XXX
+categories: episodes
+city: "Canada Day special \U0001F1E8\U0001F1E6"
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR1012207898
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 613
+permalink: /episode/613/
+quote: The Great White North
+simplecast_episode_id: XXXX
+simplecast_uid: 930e0ceb-101a-4122-99d9-450ac09e7c24
 ---
 
 To celebrate Canada Day this July 1, it's a very special episode full of childhood and teenage writing about our home and native land. Letters to Canadian prime ministers, encounters with Canadian wildlife, a harsh introduction to Canadian weather, and much more.

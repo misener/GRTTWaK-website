@@ -10,6 +10,7 @@ permalink: /episode/305/
 quote: At least I know I'm fertile
 season: 3
 simplecast_episode_id: 27871
+simplecast_uid: 93cfc350-4830-498d-9763-b3d76c780509
 ---
 
 Erin laments being a late bloomer, Jenna reads her last will and testament, Michelle takes an east-coast-themed acid trip, and much more. Recorded live at [The Company House](http://www.thecompanyhouse.ca/) in Halifax, NS.

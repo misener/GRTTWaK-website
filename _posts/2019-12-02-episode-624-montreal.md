@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 624
-quote: "I'm writing this stark naked"
-city: Montréal
-permalink: /episode/624/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Montréal
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR3150767809
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 624
+permalink: /episode/624/
+quote: I'm writing this stark naked
+simplecast_episode_id: XXXX
+simplecast_uid: a54902a6-0973-4bba-91f9-237a919b6186
 ---
 
 Dan hates camp, Amanda gets naked in the rain, Ash has a crush on a barista, and much more. Recorded live at La Sala Rossa in Montréal.

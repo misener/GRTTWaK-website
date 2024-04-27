@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 611
-quote: "The worst mistake of my whole entire life"
-city: Edmonton
-permalink: /episode/611/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Edmonton
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR5440322534
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 611
+permalink: /episode/611/
+quote: The worst mistake of my whole entire life
+simplecast_episode_id: XXXX
+simplecast_uid: b9432950-9b5e-4b0d-b9f8-923ece8aeddc
 ---
 
 Anna documents her first kiss, Laura regrets shoplifting, Eloise wants to rid the world of communism, and much more. Recorded live at The Rec Room in Edmonton.

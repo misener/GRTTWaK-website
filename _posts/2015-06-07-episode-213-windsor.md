@@ -10,6 +10,7 @@ quote: You live and you learn
 redirect_from: /2015/06/episode-213/
 season: 2
 simplecast_episode_id: 27721
+simplecast_uid: 32a27b92-4be3-4813-9f4b-376b8168f84b
 ---
 
 Breaking up, getting fired, and dissing your home country. Recorded live at Phog Lounge in Windsor, ON.

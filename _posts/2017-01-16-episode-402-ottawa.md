@@ -10,6 +10,7 @@ permalink: /episode/402/
 quote: Homemade birth movies
 season: 4
 simplecast_episode_id: 57613
+simplecast_uid: 6f4c97b2-c277-4737-9226-e64484281815
 ---
 
 Cassandra explores Wicca, Adam avoids birth movies, Derek writes a food-based love poem, and much more. Recorded live at Yuk Yuk's in Ottawa.

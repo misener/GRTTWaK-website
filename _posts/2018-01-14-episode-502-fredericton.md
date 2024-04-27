@@ -13,6 +13,7 @@ permalink: /episode/502/
 quote: I wish I could French kiss
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: c8f41bbc-7e36-4761-b6eb-ce9a5438feb6
 ---
 
 Ryan lives the "rock star" life, Julie documents a secret crush, Pat wants a bike, and much more. Recorded live at [Charlotte Street Arts Centre](http://www.charlottestreetarts.ca) in Fredericton.

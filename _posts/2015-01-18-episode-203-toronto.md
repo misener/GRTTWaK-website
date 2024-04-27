@@ -10,6 +10,7 @@ quote: My new nickname is 'mouth'
 redirect_from: /2015/01/episode-203-new-nickname-mouthtoronto/
 season: 2
 simplecast_episode_id: 27711
+simplecast_uid: 7ab358f1-4fd0-419a-8a77-c03327fb586b
 ---
 
 A bald eagle, war between Canada and China, and lots of French kissing. Recorded live at The Garrison in Toronto, Ontario.

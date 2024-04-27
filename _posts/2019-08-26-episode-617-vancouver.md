@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 617
-quote: "Mr. Sexy Legs"
-city: Vancouver
-permalink: /episode/617/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Vancouver
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR2120353585
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 617
+permalink: /episode/617/
+quote: Mr. Sexy Legs
+simplecast_episode_id: XXXX
+simplecast_uid: 0e1d24bc-3e1f-4bac-9094-9329741dd196
 ---
 
 Carol watches Titanic, Alan shares a pun-filled geography lesson, Ev contemplates success and failure, and much more. Recorded live at The York Theatre in Vancouver.

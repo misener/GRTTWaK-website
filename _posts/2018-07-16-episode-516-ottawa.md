@@ -13,6 +13,7 @@ permalink: /episode/515/
 quote: Big pimpin' life goals
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: e2544682-0b01-480c-9c0b-d5609a1bc6a1
 ---
 
 Matt pulls pranks, Yasmina visits Rome, Janna reads her personal mission statement, and much more. Recorded live at The Gladstone Theatre in Ottawa.

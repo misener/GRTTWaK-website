@@ -11,6 +11,7 @@ quote: A couple of popped-out eyeballs
 redirect_from: /2015/10/episode-222/
 season: 2
 simplecast_episode_id: 27730
+simplecast_uid: 8b899ad9-6e7f-47f6-b08c-9022f4108d69
 ---
 
 Plans for revenge, poetry about chicken pox, and and backhanded compliments in the form of career advice. Recorded live at the Kings's Head Pub in Winnipeg, MB.

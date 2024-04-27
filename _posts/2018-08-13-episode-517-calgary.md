@@ -13,6 +13,7 @@ permalink: /episode/517/
 quote: Dear Michael Jackson
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 603ca464-1b0e-4339-9c78-427bd351f1a8
 ---
 
 Inez gets her first boyfriend, Wade writes California Raisins fan fiction, Jessica shares passive aggressive poetry, and much more. Recorded live at the Leacock Theatre at Mount Royal University in Calgary.

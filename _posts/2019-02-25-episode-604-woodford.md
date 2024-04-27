@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 604
-quote: "Hunting for Yowies"
-city: Woodford
-permalink: /episode/604/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Woodford
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR1448630204
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 604
+permalink: /episode/604/
+quote: Hunting for Yowies
+simplecast_episode_id: XXXX
+simplecast_uid: edf2afc1-1b74-4ccb-95f6-fcc8837b8017
 ---
 
 Kate tries to drop her boyfriend, Sax hunts Yowies, Oliver debunks the concept of true love, and much more. Recorded live at the [Woodford Folk Festival](https://woodfordfolkfestival.com).

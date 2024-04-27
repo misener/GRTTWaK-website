@@ -10,6 +10,7 @@ permalink: /episode/306/
 quote: Virginity is like a birthday cake
 season: 3
 simplecast_episode_id: 29274
+simplecast_uid: 4b19e5f0-b242-4093-8e72-1cb69f8292d1
 ---
 
 Terra compares virginity to a birthday cake, Bradley explains how to find a rock, Mary plans to "bump off" a nun, and much more. Recorded live at [Yuk Yuk's](https://www.yukyuks.com/calgary) in Calgary, AB.

@@ -13,6 +13,7 @@ permalink: /episode/601/
 quote: Punk rock is today’s revolution
 season: 6
 simplecast_episode_id: XXXX
+simplecast_uid: 29a03ce1-8da6-43b0-b70c-28ae140da5e5
 ---
 
 Julia picks up a hitchhiker, Mitra goes to a dance, Doug gets scientific, and much more. Recorded live at the Victoria Event Centre in Victoria.

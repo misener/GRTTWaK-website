@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 606
-quote: "We all smelled like poo"
-city: Saskatoon
-permalink: /episode/606/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Saskatoon
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR5152869199
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 606
+permalink: /episode/606/
+quote: We all smelled like poo
+simplecast_episode_id: XXXX
+simplecast_uid: 9e2a94d0-bef2-4cda-856a-e370c0d06db4
 ---
 
 Kim writes a ransom note, Kurt tells the story of a magic jungle mouse, Julianna falls off a tractor, and much more. Recorded live at [The Broadway Theatre](https://broadwaytheatre.ca) in Saskatoon.

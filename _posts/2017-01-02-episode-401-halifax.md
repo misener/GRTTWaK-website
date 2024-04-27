@@ -10,6 +10,7 @@ permalink: /episode/401/
 quote: God bless Green Day and Danny Williams
 season: 4
 simplecast_episode_id: 55985
+simplecast_uid: 22907bcf-a92f-4579-8304-9faa0a4c0e32
 ---
 
 Emilie gets a visit from the cow inseminator, Toni gets caught drinking, Jennifer writes fan fiction about public transit, and much more. Recorded live at The Company House in Halifax.

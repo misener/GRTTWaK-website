@@ -11,6 +11,7 @@ quote: A pornographic magazine hidden in a pile of wood
 redirect_from: /2015/11/episode-224-a-pornographic-magazine-hidden-in-a-pile-of-wood-kitchener/
 season: 2
 simplecast_episode_id: 27732
+simplecast_uid: 2f85f069-642d-4683-ba59-1457ea7a1d9a
 ---
 
 Drunken necking, deep misunderstandings about the Catholic church, and a dirty magazine hidden in a pile of wood. Recorded live at The Registry Theatre in Kitchener, ON.

@@ -7,9 +7,10 @@ guid: 1a080db8-97b1-4512-833d-11962f7bb351
 megaphone_uid: GUR3930405533
 number: 319
 permalink: /episode/319/
-quote: The first time I'd seen a real one.
+quote: The first time I'd seen a real one
 season: 3
 simplecast_episode_id: 46693
+simplecast_uid: 2f17e0ce-2fd2-4f76-bab5-99ee37a9107a
 ---
 
 Maureen contemplates losing her virginity, Rajiv writes a lullabye about the Iran-Contra affair, Kimberley shares a steamy shower scene, and much more. Recorded live at the Black Knight Pub in Yellowknife, NWT.

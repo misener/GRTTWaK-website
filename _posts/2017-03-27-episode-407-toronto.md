@@ -10,6 +10,7 @@ permalink: /episode/407/
 quote: Love is like a terrifying blanket
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: e2cc836f-7958-4378-8633-c62b58ddf9d9
 ---
 
 Frances writes love letters to a stranger, Tish vists planet Grammar, Matthew buys a discount turkey burger, and much more. Recorded live at the Tranzac in Toronto.

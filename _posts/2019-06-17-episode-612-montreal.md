@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 612
-quote: "How dirty are you?"
-city: Montréal
-permalink: /episode/612/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Montréal
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR2876865457
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 612
+permalink: /episode/612/
+quote: How dirty are you?
+simplecast_episode_id: XXXX
+simplecast_uid: 6b8e3046-76b0-4d37-bf1a-8b778e2b571c
 ---
 
 Cora stalks a boy, Jeff puts an unusual spin on a classic children's story, Eliza learns about personification, and much more. Recorded live at La Sala Rossa in Montréal.

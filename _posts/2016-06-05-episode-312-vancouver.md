@@ -10,6 +10,7 @@ permalink: /episode/312/
 quote: I'm not one of those psycho girls
 season: 3
 simplecast_episode_id: 38946
+simplecast_uid: 81cd943d-c5b4-4cfc-9115-fa8c5a5cbb8c
 ---
 
 Heidi tries to keep things above the neck, Cam rips off a classic fable, Elena writes a letter to Prince William, and much more. Recorded live at the Biltmore Cabaret in Vancouver, BC.

@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 619
-quote: "Atomic fart blasts"
-city: Halifax
-permalink: /episode/619/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Halifax
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR5912182447
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 619
+permalink: /episode/619/
+quote: Atomic fart blasts
+simplecast_episode_id: XXXX
+simplecast_uid: 9fb73d13-92c8-46ac-93fc-b344d1119eaa
 ---
 
 Amy laments being a pre-teen, Krista writes a letter to her future self, Carolyn's rabbit dies, and much more. Recorded live at The Carleton in Halifax.

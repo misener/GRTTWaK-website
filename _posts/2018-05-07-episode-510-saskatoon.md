@@ -13,6 +13,7 @@ permalink: /episode/510/
 quote: People are becoming fanatical about computers
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: fca9b97c-0490-463b-964a-ef750d434d6b
 ---
 
 Sarah makes rules for her future children, Val recaps the early 1980s, Cody reads a spooky Choose Your Own Adventure-style story, and much more. Recorded live at The Broadway Theatre in Saskatoon.

@@ -1,16 +1,16 @@
 ---
 categories: episodes
-season: 6
+city: Valentine's Day special
 episode: 3
-number: 603
-quote: Passion at its finest"
-city: "Valentine's Day special"
-permalink: /episode/603/
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR5001823017
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 603
+permalink: /episode/603/
+quote: Passion at its finest"
+season: 6
+simplecast_uid: 1babe44b-23b3-4d18-9682-3df7ea32b941
 ---
 
 From secret crushes to breakup poems, raging hormones to long distance love letters... it's a very special episode of Grownups Read Things They Wrote as Kids dedicated to love, romance, and the awkward, awesome things things that can happen when kids fall in, and out of love.

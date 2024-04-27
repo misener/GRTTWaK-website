@@ -10,6 +10,7 @@ permalink: /episode/326/
 quote: Hello there, big boy
 season: 3
 simplecast_episode_id: 55392
+simplecast_uid: 6f0b22f8-70f3-450c-a7cc-4f86e6b6cc78
 ---
 
 John feels funny about Christmas carols, Roger moves to Canada, Esther writes mandatory letters from camp, and much more. Recorded live in Toronto at the Bloor Hot Docs Cinema as part of the inaugural [Hot Docs Podcast Festival](http://www.hotdocs.ca/p/podcastfestival).

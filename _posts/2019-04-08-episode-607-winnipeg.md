@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 607
-quote: "Let the devil take my soul"
-city: Winnipeg
-permalink: /episode/607/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Winnipeg
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR4683352866
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 607
+permalink: /episode/607/
+quote: Let the devil take my soul
+simplecast_episode_id: XXXX
+simplecast_uid: e3b1ba37-c1ea-4146-a68d-a1d82349384d
 ---
 
 Carley writes a postcard to a famous musician, Rheannon gets her heart broken, Sara shares a moral tale about wishes, and much more. Recorded live at the Park Theatre in Winnipeg.

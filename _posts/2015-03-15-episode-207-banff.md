@@ -10,6 +10,7 @@ quote: Half-baked psycho pervert
 redirect_from: /2015/03/episode-207-half-baked-psycho-pervert-banff/
 season: 2
 simplecast_episode_id: 27715
+simplecast_uid: 65580e5d-e10d-41fa-9af7-3f511123d871
 ---
 
 Phantom killer kittens, a fight over an $800  phone bill, and an island with no babes. Recorded live at The Club in Banff, Alberta.

@@ -10,6 +10,7 @@ permalink: /episode/321/
 quote: My yearly love attack
 season: 3
 simplecast_episode_id: 49507
+simplecast_uid: 67c2f5af-a02f-427d-ac8f-8745ee92f3ba
 ---
 
 George might be a bowling addict, Laurel suggests ways to improve Whitehorse, Andrew takes care of his baby brother, and much more. Recorded live at the [Old Firehall](http://yukonartscentre.com/firehall/) in Whitehorse, Yukon. Co-presented by [BYTE Empowering Youth](https://www.yukonyouth.com).

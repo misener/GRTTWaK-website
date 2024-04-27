@@ -1,16 +1,16 @@
 ---
 categories: episodes
-season: 6
-episode: 2
-number: 602
-quote: "No better than a rag"
 city: Yellowknife
-permalink: /episode/602/
+episode: 2
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR2082175133
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 602
+permalink: /episode/602/
+quote: No better than a rag
+season: 6
+simplecast_uid: 1ea0b24b-1cec-4e75-b3c6-3e12f179f530
 ---
 
 Jane explains the miracle of sponges, Chris tells the tale of a mischievous elf, Emily has an incident on the monkey bars, and much more. Recorded live at the Black Knight in Yellowknife.

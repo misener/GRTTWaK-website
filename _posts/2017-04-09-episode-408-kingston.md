@@ -10,6 +10,7 @@ permalink: /episode/408/
 quote: If you are lucky, you will die
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 828d39f0-50b4-4675-b15a-d24d374fa96c
 ---
 
 Wendy reflects on the Apollo 11 space mission, Chris writes horoscopes for his elementary school newsletter, Kristy dresses up as a prostitute for Halloween, and much more. Recorded live at [The Mansion](https://mansion.rocks) in Kingston.

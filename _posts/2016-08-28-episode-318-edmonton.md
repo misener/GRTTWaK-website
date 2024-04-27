@@ -10,6 +10,7 @@ permalink: /episode/318/
 quote: Who needs boobs? I don't.
 season: 3
 simplecast_episode_id: 45476
+simplecast_uid: e6d73207-216b-4155-8ca4-cd6943ceb1af
 ---
 
 Jamie lists things (and people) she hates, Nora and Stanley find love in the feminine hygiene aisle, Carlito writes a song about girl repellent, and much more. Recorded live at the Mercury Room in Edmonton, AB.

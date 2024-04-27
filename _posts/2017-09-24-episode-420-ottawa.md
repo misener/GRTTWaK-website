@@ -9,6 +9,7 @@ number: 420
 permalink: /episode/420/
 quote: Thinking about getting stoned
 season: 4
+simplecast_uid: 25dd8b71-aafe-493c-9e63-b49b024c1309
 ---
 
 Todd worries that he's sitting next to a corpse, Rose reads poems about unrequited love, Diane wishes upon a star, and much more. Recorded live at Yuk Yuk's in Ottawa.

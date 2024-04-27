@@ -13,6 +13,7 @@ permalink: /episode/522/
 quote: Halloween Spooktacular
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 7d43df38-3b74-4e09-afd2-a47edb2df722
 ---
 
 A very special episode full of spooky, scary, spine-tingling childhood and teenage writing, recorded live across Canada.

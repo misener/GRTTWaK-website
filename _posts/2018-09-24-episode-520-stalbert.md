@@ -13,6 +13,7 @@ permalink: /episode/520/
 quote: A virginal sex goddess
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: b044cd47-db63-4f93-9dcb-1b06009e25f5
 ---
 
 Taylor lights a canoe on fire, Maura experiences an embarassing gas leak, Vanessa sees Daniel Radcliffe nude, and much more. Recorded live at the Arden Theatre in St. Albert.

@@ -10,6 +10,7 @@ permalink: /episode/303/
 quote: Things to do with your menstrual blood
 season: 3
 simplecast_episode_id: 27738
+simplecast_uid: f53edc40-8ba3-465b-9827-94abc77b27ba
 ---
 
 Olive lists things to do with your menstrual blood, Shirley describes a terrifying solar eclipse, Jeff reveals his secret soap opera obsession, and much more. Recorded live at the Tranzac in Toronto.

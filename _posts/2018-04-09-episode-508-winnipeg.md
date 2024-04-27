@@ -13,6 +13,7 @@ permalink: /episode/508/
 quote: Your bum, my pillow
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 6b83d28e-77a2-44ba-b04b-f4226bdbe330
 ---
 
 Brigette puts her heart on eBay, Kyra warns snoopers, Radean obsesses about bubble gum, and much more. Recorded live at the Park Theatre in Winnipeg.

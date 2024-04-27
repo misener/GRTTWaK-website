@@ -10,6 +10,7 @@ permalink: /episode/418/
 quote: Brains are better than boobs
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: de26b4b8-46c6-474d-999c-c3c521c003b4
 ---
 
 Maura contemplates puberty, Matt poops his pants, Michelle imagines a family of horses, and much more. Recorded live at The Arden Theatre in St. Albert.

@@ -10,6 +10,7 @@ permalink: /episode/310/
 quote: I would totally date you if I wasn't you
 season: 3
 simplecast_episode_id: 37290
+simplecast_uid: 713dd941-82d0-45f6-806d-ee0c85c44902
 ---
 
 Barry gets a "hard-on" during The Ed Sullivan Show, Katherine weighs the pros and cons of losing her virginity, Danica files a report about the new trend of karaoke, and much more. Recorded live at The Refinery in Saskatoon, SK.

@@ -13,6 +13,7 @@ permalink: /episode/513/
 quote: My purity ring
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 65ff5a15-aa38-429b-a8c8-68361f28b7f7
 ---
 
 Brittany writes to her future husband, Marlene contemplates going all the way, Luke imagines life as a tugboat, and much more. Recorded live at the York Theatre in Vancouver.

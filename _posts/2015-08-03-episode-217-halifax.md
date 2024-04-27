@@ -10,6 +10,7 @@ quote: I'm crying while I write this letter
 redirect_from: /2015/08/episode-217-im-crying-while-i-write-this-letter-halifax/
 season: 2
 simplecast_episode_id: 27725
+simplecast_uid: 2438c2bf-934f-49ac-b656-bba701b7541a
 ---
 
 A secret spy club, haiku about death, and a murder-mystery coming out story. Recorded live at The Company House in Halifax, NS.

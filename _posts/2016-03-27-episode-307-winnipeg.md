@@ -10,6 +10,7 @@ permalink: /episode/307/
 quote: I hugged with girls today
 season: 3
 simplecast_episode_id: 33777
+simplecast_uid: 6ed45947-2ae9-4f31-9c57-40402e8f4cb4
 ---
 
 Karleigh threatens the Tooth Fairy, Kaj reads a comic book about giant mutant beavers, Jen writes a letter to the Prime Minister, and much more. Recorded live at the [Park Theatre](http://myparktheatre.com/) in Winnipeg, MB.

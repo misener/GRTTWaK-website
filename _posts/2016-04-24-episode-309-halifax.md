@@ -10,6 +10,7 @@ permalink: /episode/309/
 quote: We looked and smelled deadly
 season: 3
 simplecast_episode_id: 36275
+simplecast_uid: d4bfc77e-43a8-4dc6-a9ad-8f3e97d7d6cf
 ---
 
 Renee finds herself in an 8th-grade love triangle, Gordon writes short fiction about crime-fighting insects, Sarah confesses to petty crime, and much more. Recorded live at [The Company House](http://www.thecompanyhouse.ca/) in Halifax, NS.

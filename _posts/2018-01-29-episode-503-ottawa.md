@@ -13,6 +13,7 @@ permalink: /episode/503/
 quote: One big, long, painful, adolescent experiment
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 19c4637c-fb9c-46c1-9a93-c53bd091a72d
 ---
 
 Caitlin contemplates her first kiss, Todd writes a poem about picking your nose, Melanie reviews *The X-Files*, and much more. Recorded live at The Gladstone Theatre in Ottawa.

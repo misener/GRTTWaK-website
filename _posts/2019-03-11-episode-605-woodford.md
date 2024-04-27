@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 605
-quote: "Get down and party"
-city: Woodford
-permalink: /episode/605/
-simplecast_episode_id: XXXX
 art19_id: XXX
+categories: episodes
+city: Woodford
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR4332614540
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 605
+permalink: /episode/605/
+quote: Get down and party
+simplecast_episode_id: XXXX
+simplecast_uid: 53eeaf36-0039-4ae1-8cbe-1b6c0363a5b4
 ---
 
 Jemma tricks her grandma, Mark writes a rap song, Glen fights a skeleton, and much more. Recorded live at the [Woodford Folk Festival](https://woodfordfolkfestival.com/).

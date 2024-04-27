@@ -10,6 +10,7 @@ permalink: /episode/323/
 quote: Looks old in a hot way
 season: 3
 simplecast_episode_id: 52413
+simplecast_uid: 938c8d12-6357-472e-afcd-72369ee9c9d4
 ---
 
 Susan steals vegetables, Glenn goes bumper-hitching, Claire reads an angry letter addressed to math, and much more. Recorded live in [Yuk Yuk](https://www.yukyuks.com/ottawa)'s in Ottawa, ON.

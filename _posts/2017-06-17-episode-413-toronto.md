@@ -10,6 +10,7 @@ permalink: /episode/413/
 quote: You are not a beefcake
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 7bac3408-ff38-47f1-89b4-6b52c856e769
 ---
 
 Sarah writes a fan letter to Dean Cain, Chandra has a steamy make-out session, Anuj shares a story about the human reproductive system, and much more. Recorded live at the Tranzac in Toronto.

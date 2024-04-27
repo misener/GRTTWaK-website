@@ -10,6 +10,7 @@ permalink: /episode/412/
 quote: He went to Uranus
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 3dd4cb81-aee7-4b29-bda7-a59f795a13e9
 ---
 
 Suzie explains why it's good to lie (sometimes), Kameron wishes for a job with good pay, Carly and Lauren visit Planet Oreo, and much more. Recorded live at The Park Theatre in Winnipeg.

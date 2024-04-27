@@ -10,6 +10,7 @@ permalink: /episode/422/
 quote: Witch with a capital B
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 9721173e-c343-4563-9540-81bebef886dc
 ---
 
 Sheila shares a wartime record, Gregory moves to a new city, Elyse compares humans to dinosaurs, and much more. Recorded live at the Victoria Event Centre in Victoria, BC.

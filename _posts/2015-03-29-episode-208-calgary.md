@@ -10,6 +10,7 @@ quote: Backslide into lust
 redirect_from: /2015/03/episode-208-backslide-into-lust-calgary/
 season: 2
 simplecast_episode_id: 27716
+simplecast_uid: 3d2c179e-6071-47f7-9cbe-8724f206f8c5
 ---
 
 Passive-aggressive poetry, sex in the 1980s, and a really great first date. Recorded live at Broken City in Calgary, Alberta.

@@ -13,6 +13,7 @@ permalink: /episode/514/
 quote: A handy turn of events
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 991a1c54-b093-431a-92b8-6b4a8c014f58
 ---
 
 Luke writes a breakup letter, Jason curses his romantic rival, Kristina shares a poem about a scab, and much more. Recorded live at the Leacock Theatre at Mount Royal University in Calgary.

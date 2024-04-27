@@ -10,6 +10,7 @@ permalink: /episode/320/
 quote: Stages of horniness
 season: 3
 simplecast_episode_id: 48461
+simplecast_uid: 38597bd7-b248-4338-8aa5-e430afe088c6
 ---
 
 Rachel plans a skinny-dipping prank, Josh writes a very formal love note, Dianne mashes up fairy tales, and much more. Recorded live at the Tranzac Club in Toronto.

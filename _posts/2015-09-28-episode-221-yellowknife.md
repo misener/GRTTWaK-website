@@ -11,6 +11,7 @@ quote: Gone are my days of hedonism and mediocrity
 redirect_from: /2015/09/episode-221-gone-are-my-days-of-hedonism-and-mediocrity-yellowknife/
 season: 2
 simplecast_episode_id: 27729
+simplecast_uid: c5f34222-e468-411f-9849-08a4bafeedec
 ---
 
 Weak bladders, friends of the forest, and a proven strategy for dealing with bullies. Recorded live at the [Black Knight Pub](http://www.blackknightpub.com/) in Yellowknife, NT.

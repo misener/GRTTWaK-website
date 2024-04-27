@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 618
-quote: "Hottie Hunter"
-city: Victoria
-permalink: /episode/618/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Victoria
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR4332422327
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 618
+permalink: /episode/618/
+quote: Hottie Hunter
+simplecast_episode_id: XXXX
+simplecast_uid: 1edf38e8-69f5-477a-994c-abe44a60984f
 ---
 
 Marissa goes hottie hunting, Anna dislikes piano lessons, Jeni writes an unauthorized sequel to a 1964 young adult novel, and much more. Recorded live at the Victoria Event Centre in Victoria.

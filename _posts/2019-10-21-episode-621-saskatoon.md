@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 621
-quote: "Kissed by a wet donkey"
-city: Saskatoon
-permalink: /episode/621/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Saskatoon
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR2679478462
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 621
+permalink: /episode/621/
+quote: Kissed by a wet donkey
+simplecast_episode_id: XXXX
+simplecast_uid: d0b34956-8c3d-4f2b-959d-bb4f6eb301a2
 ---
 
 Corrinne wants a pet gerbil, Heather wants to see balls, Lauryn wants to run away from home, and much more. Recorded live at The Broadway Theatre in Saskatoon.

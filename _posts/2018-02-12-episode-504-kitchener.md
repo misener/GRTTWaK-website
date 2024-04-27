@@ -13,6 +13,7 @@ permalink: /episode/504/
 quote: My mom's heart
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 93cbb890-647f-4bd4-bcd5-46d0a4dd1c64
 ---
 
 Jessica describes the perfect guy, Moody reads a love poem, Meredith explains important rules for witches, and much more. Recorded live at The Walper Hotel in Kitchener.

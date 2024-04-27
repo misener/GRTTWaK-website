@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 620
-quote: "We only want each other for the kissing"
-city: Toronto
-permalink: /episode/620/
-simplecast_episode_id: XXXX
 art19_id: XXX
+categories: episodes
+city: Toronto
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR9930294468
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 620
+permalink: /episode/620/
+quote: We only want each other for the kissing
+simplecast_episode_id: XXXX
+simplecast_uid: 772dc32b-7492-4587-9620-a894de9a83e9
 ---
 
 Emilia recounts her first kiss, Michelle tries to guilt her parents, Natalie recognizes the importance of eye health, and much more. Recorded live at the Royal Cinema in Toronto.

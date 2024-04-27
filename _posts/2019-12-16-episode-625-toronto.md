@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 625
-quote: "Hugs and kisses aren't enough"
-city: Toronto
-permalink: /episode/625/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Toronto
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR1286472167
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 625
+permalink: /episode/625/
+quote: Hugs and kisses aren't enough
+simplecast_episode_id: XXXX
+simplecast_uid: 3feb605e-edf7-492c-833f-def19497e2e6
 ---
 
 Holly gets her friends out of jail, Vince lists his favourite things, Peggy crushes on Matthew Perry, and much more. Recorded live at The Royal Cinema in Toronto.

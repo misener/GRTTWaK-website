@@ -10,6 +10,7 @@ quote: It's not a cult!
 redirect_from: /2015/07/episode-215-its-not-a-cult-detroit/
 season: 2
 simplecast_episode_id: 27723
+simplecast_uid: f7c98e75-27e1-4af0-999f-aea34d68fdad
 ---
 
 Firearm accidents, a speech for Bill Gates, and a step-by-step guide to popularity. Recorded live at Cliff Bell's in Detroit, MI.

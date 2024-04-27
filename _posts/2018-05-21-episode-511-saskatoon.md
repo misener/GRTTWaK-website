@@ -13,6 +13,7 @@ permalink: /episode/511/
 quote: Arousal ≠ chastity
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 9501d9e9-7752-4821-ad27-a23c96cf2098
 ---
 
 Carmody lusts after Gary Oldman, Hank gets hit in the face, Mackenzie has a wart removed, and much more. Recorded live at The Broadway Theatre in Saskatoon.

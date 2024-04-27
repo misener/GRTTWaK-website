@@ -10,6 +10,7 @@ permalink: /episode/324/
 quote: I love you more than chicken hearts
 season: 3
 simplecast_episode_id: 53374
+simplecast_uid: cb7b803a-c8c2-4de6-a7e8-c59a8d1deee7
 ---
 
 Song pulls a telemarketing prank, Rebecca obsesses over Justin Timberlake, Melanie makes a "special friend" at camp, and much more. Recorded live in Calgary, AB.

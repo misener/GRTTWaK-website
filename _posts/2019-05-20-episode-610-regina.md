@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 610
-quote: "My hormones were flying"
-city: Regina
-permalink: /episode/610/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Regina
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR6758049983
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 610
+permalink: /episode/610/
+quote: My hormones were flying
+simplecast_episode_id: XXXX
+simplecast_uid: 393f852b-dee8-431a-a229-25ac2358ebb5
 ---
 
 Kate writes poems about Prince William, Lynette describes her first kiss, Hannah's brothers fart in her room, and much more. Recorded live at The Artesian in Regina.

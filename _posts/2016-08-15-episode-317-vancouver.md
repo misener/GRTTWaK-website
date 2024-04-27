@@ -10,6 +10,7 @@ permalink: /episode/317/
 quote: My love floats lonely as a feather
 season: 3
 simplecast_episode_id: 44489
+simplecast_uid: 8ffaec6d-2863-4ff5-9311-40d0950119dd
 ---
 
 Bernadette makes a silent vow, Omar rebels against middle school propaganda, Willow writes an obituary, and much more. Recorded live at the Biltmore Cabaret in Vancouver, BC.

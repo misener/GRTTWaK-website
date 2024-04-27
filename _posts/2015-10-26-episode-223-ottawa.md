@@ -11,6 +11,7 @@ quote: Wieners are stupid and so is health class
 redirect_from: /2015/10/episode-223-wieners-are-stupid-and-so-is-health-class-ottawa/
 season: 2
 simplecast_episode_id: 27731
+simplecast_uid: b51b8e1e-4b8d-408e-8e30-570bce814f62
 ---
 
 A champion high-jumping snake, an underwhelming sex ed class, and what it's like to work in a cemetery. Recorded live at Yuk Yuk's in Ottawa, ON.

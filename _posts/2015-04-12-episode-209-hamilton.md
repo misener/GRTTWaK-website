@@ -10,6 +10,7 @@ quote: Stupit and dumb and especially ugly
 redirect_from: /2015/04/episode-209-stupit-and-dumb-and-especially-ugly-hamilton/
 season: 2
 simplecast_episode_id: 27717
+simplecast_uid: e56f31aa-7b41-471d-ae8b-af697d210f33
 ---
 
 Dead hamsters, spin the bottle, and the truth about NYC. Recorded live at the Spice Factory in Hamilton, Ontario.

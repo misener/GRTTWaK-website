@@ -10,6 +10,7 @@ quote: Mom always said MSN was the devil
 redirect_from: /2015/05/episode-212-mom-always-said-msn-was-the-devil-toronto/
 season: 2
 simplecast_episode_id: 27720
+simplecast_uid: 2d792282-3d1e-4df6-8275-a3e74eee12ee
 ---
 
 A Jim Carrey obsession, Gulf War analysis from an 11-year-old, and the most intense love letter you’ll ever hear. Recorded live at the Gladstone Hotel Ballroom in Toronto, ON.

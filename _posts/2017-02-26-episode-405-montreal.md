@@ -10,6 +10,7 @@ permalink: /episode/405/
 quote: I will now talk about my sorrows
 season: 4
 simplecast_episode_id: 61173
+simplecast_uid: 1322e31a-050a-4d3b-bb3e-b0345cb3978a
 ---
 
 Talia overcomes her shyness, Josh reads Indiana Jones fan fiction, Madeline crushes on her bandstand partner, and much more. Recorded live at La Sala Rossa in Montréal.

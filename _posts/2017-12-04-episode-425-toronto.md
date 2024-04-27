@@ -13,6 +13,7 @@ permalink: /episode/425/
 quote: Beating the bush
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: cd2cc59b-f049-4dc5-9a66-0d73eacf8571
 ---
 
 Chris discovers he's gay, Teagan writes poems about Ebola, Ariana falls in love with an older man, and much more. Recorded live at the Tranzac in Toronto.

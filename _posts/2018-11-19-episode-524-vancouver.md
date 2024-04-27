@@ -13,6 +13,7 @@ permalink: /episode/524/
 quote: Farting in the bath
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 4fdfea59-1cdb-42bf-8a98-48e3a146f4f3
 ---
 
 Annelies farts in the bathtub, Emilie overhears her parents having sex, Ryan shares a Star Trek Christmas story, and much more. Recorded live at The York Theatre in Vancouver, in partnership with [ONE TO ONE](http://www.one-to-one.ca/volunteer/), a children's literacy program.

@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 615
-quote: "I thought my mom was an alien"
-city: Toronto
-permalink: /episode/615/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Toronto
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR9563865063
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 615
+permalink: /episode/615/
+quote: I thought my mom was an alien
+simplecast_episode_id: XXXX
+simplecast_uid: 0843c4d7-eff0-4aeb-9718-45b285c93bbb
 ---
 
 Luke wants a pet, Holly goes to a teen dance, Suzan grieves for a llama, and much more. Recorded live at The Royal Cinema in Toronto.

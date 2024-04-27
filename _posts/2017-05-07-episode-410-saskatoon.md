@@ -10,6 +10,7 @@ permalink: /episode/410/
 quote: Peanut butter is my universe
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 68fc1238-9d47-4c75-8309-ae5614a42517
 ---
 
 Dylan fights giant tarantulas, Camille shares a message from the Pope about drugs, Luke tells an amazing story of survival in southern Montana, and much more. Recorded live at the Cosmo Seniors Center as part of Winterruption 2017.

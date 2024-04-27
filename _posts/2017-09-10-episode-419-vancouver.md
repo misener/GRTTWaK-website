@@ -10,6 +10,7 @@ permalink: /episode/419/
 quote: Ten things I love about Matt
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 10592dca-c6de-45d9-a743-6aba8dbd5d61
 ---
 
 Zahida passes out during sex ed, Geoff writes a very Canadian spy story, Mandy gets a crush on the class president, and much more. Recorded live at the Rio Theatre in Vancouver.

@@ -10,6 +10,7 @@ permalink: /episode/403/
 quote: Smiling is an infectious disease
 season: 4
 simplecast_episode_id: 58915
+simplecast_uid: 489c2d2e-d7d2-4b8b-b3d3-aa30e6375ef1
 ---
 
 Bhoomika gets infected, Benj has a love affair with an inanimate object, Chelsea invents a menstruation detective, and much more. Recorded live in Toronto at the Tranzac club.

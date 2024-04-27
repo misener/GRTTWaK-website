@@ -13,6 +13,7 @@ permalink: /episode/506/
 quote: We played strip poker and held a private séance
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 5adf68ec-8c4d-4d34-a7af-c61847900cf0
 ---
 
 Marsha plays strip poker, Genevieve solves a mystery, Julia hates her entire family, and much more. Recorded live at the Charlotte Street Arts Centre in Fredericton.

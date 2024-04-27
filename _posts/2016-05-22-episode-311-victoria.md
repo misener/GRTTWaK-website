@@ -10,6 +10,7 @@ permalink: /episode/311/
 quote: Don't let the bed bugs get you pregnant
 season: 3
 simplecast_episode_id: 38149
+simplecast_uid: 1304b432-35c2-4dc2-b086-60839b587c16
 ---
 
 Carolyn finds an envelope full of nude photos, Preeti questions her faith, Rob and Trish read their love letters from 42 years ago, and much more. Recorded live at the Victoria Event Centre in Victoria, BC.

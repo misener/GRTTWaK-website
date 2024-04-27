@@ -10,6 +10,7 @@ permalink: /episode/313/
 quote: Love me, bananas
 season: 3
 simplecast_episode_id: 40334
+simplecast_uid: 8627fc45-aeec-4159-a1aa-fc4838d1269b
 ---
 
 Shelby worries about evil bananas, Patrick visits another planet, Simone stops indenting, and much more. Recorded live at [La Sala Rossa](http://lasalarossa.com/) in Montréal, QC.

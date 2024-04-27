@@ -10,6 +10,7 @@ quote: Stabbing each other with our insecurities
 redirect_from: /2015/05/211-stabbing-each-other-with-our-insecurities-vancouver/
 season: 2
 simplecast_episode_id: 27719
+simplecast_uid: 2449ac32-a58d-4864-b57d-6fd178e29214
 ---
 
 Angry LiveJournal entries, a poem about losing your virginity, and a dead moose carcass. Recorded live at Electric Owl Social Club in Vancouver, BC.

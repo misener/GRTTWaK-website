@@ -1,17 +1,17 @@
 ---
-categories: episodes
-number: 608
-quote: "Puberty has taken her"
-city: Montréal
-permalink: /episode/608/
-simplecast_episode_id: XXXX
 art19_id: XXXX
-megaphone_uid: GUR6843530434
-
+categories: episodes
+city: Montréal
 episode_link_apple: 1000436051369
-episode_link_spotify: 5zFl5PSMtynRztaErZbQh2
 episode_link_google: M2RiM2VmM2MtMWU5ZC0xMWU5LTkzN2ItMDM0ZDk5ZGNlMjFi
-episode_link_radiopublic: 
+episode_link_radiopublic: null
+episode_link_spotify: 5zFl5PSMtynRztaErZbQh2
+megaphone_uid: GUR6843530434
+number: 608
+permalink: /episode/608/
+quote: Puberty has taken her
+simplecast_episode_id: XXXX
+simplecast_uid: ae1358d1-3f03-4d1f-bb97-cc176c4ebd02
 ---
 
 Nisha gets drunk, Danielle falls in love on the bus, nobody eats the fish Jonah caught, and much more. Recorded live at [La Sala Rossa](https://casadelpopolo.com) in Montréal. 

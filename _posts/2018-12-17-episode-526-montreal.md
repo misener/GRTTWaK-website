@@ -13,6 +13,7 @@ permalink: /episode/526/
 quote: I wrecked his little heart
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 55870dbd-b4ac-4162-8b59-3f24682db081
 ---
 
 Kim is mad at Britney Spears, Daniel raps a love song, Myra wonders if she's fake, and much more. Recorded live at La Sala Rossa in Montréal.

@@ -9,6 +9,7 @@ permalink: /episode/204/
 quote: I don't even know what hormones are!
 season: 2
 simplecast_episode_id: 27712
+simplecast_uid: 9b593ef8-c458-484d-ab5b-a306dfc0efc0
 ---
 
 Hot dog obsession, Canada-U.S. relations, and falling in love with a waiter. Recorded live at Phog Lounge in Windsor, Ontario.

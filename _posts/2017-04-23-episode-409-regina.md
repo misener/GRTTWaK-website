@@ -10,6 +10,7 @@ permalink: /episode/409/
 quote: I'm pretty sure I missed his lips
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: b76440fd-66fe-4b3f-be44-0a97d6dad379
 ---
 
 Robyn meets a flying whale, Todd tells a cautionary tale about drugs and alcohol, Ashley gets a hug from Rob Thomas of Matchbox 20, and much more. Recorded live at The Artesian in Regina as part of Winterruption 2017.

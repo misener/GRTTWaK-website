@@ -10,6 +10,7 @@ quote: Hayrides and other indignities
 redirect_from: /2015/02/episode-205-hayrides-indignities-ottawa/
 season: 2
 simplecast_episode_id: 27713
+simplecast_uid: a95996bd-7f7d-41d8-bd41-1d4c29801119
 ---
 
 Unsolicited apology notes, vampire-inspired poetry, and political analysis from a 9-year-old. Recorded live at the Bytown Tavern in Ottawa, Ontario.

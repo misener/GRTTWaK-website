@@ -13,6 +13,7 @@ permalink: /episode/509/
 quote: Technically, I'm a witch
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: fbdf20b0-190c-43a5-b861-12970c194c94
 ---
 
 Danielle sings about arithmetic, Lydia remembers her grandfather, Robbie writes a letter to the universe, and much more. Recorded live in Chicago.

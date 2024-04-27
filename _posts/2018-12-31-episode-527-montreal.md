@@ -13,6 +13,7 @@ permalink: /episode/527/
 quote: The Republic of Dad
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 315c8b58-127f-4a06-aed1-1e7922006488
 ---
 
 Paul critiques Pop Art, Nisha recounts a feline miracle, Serenay drafts a UN resolution, and much more. Recorded live at [La Sala Rossa](https://casadelpopolo.com) in Montréal.

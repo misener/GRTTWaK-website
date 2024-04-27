@@ -10,6 +10,7 @@ permalink: /episode/416/
 quote: He was puberized
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 116eda1b-59a6-4d81-8dc2-32f98762152d
 ---
 
 Michelle meets her cute penpal, Fadhili obsesses over Transformers, Marty shares a whale of a tale, and much more. Recorded live at Yuk Yuk's in Ottawa.

@@ -11,6 +11,7 @@ published: true
 quote: We're not dating. We're just in love with each other.
 season: 3
 simplecast_episode_id: 50411
+simplecast_uid: 74e86b7e-914e-49c7-a954-3f0e2e56bb47
 ---
 
 Tara writes a letter to her future self, Ron loves and lusts in vain, Felicia and Skylar discuss hookups, and much more. Recorded live at the Biltmore Cabaret in Vancouver, BC.

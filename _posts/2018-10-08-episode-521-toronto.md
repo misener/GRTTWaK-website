@@ -13,6 +13,7 @@ permalink: /episode/521/
 quote: Mouth-to-mouth contact
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 917daa32-d374-46bf-91be-04f284d8953a
 ---
 
 Chris has a Star Trek sex dream, Luke gets a haircut, Lauren swears (a lot), and much more. Recorded live at the Royal Cinema in Toronto in partnership with [The Word on the Street Festival](https://thewordonthestreet.ca/toronto/).

@@ -9,6 +9,7 @@ number: 406
 permalink: /episode/406/
 quote: My mom is nice. My dad is OK.
 season: 4
+simplecast_uid: 8ce3419e-e1cc-4ae0-a291-65482228f4b1
 ---
 
 Nellie crushes on fictional characters, Dan plays spin the bottle, Rachel learns a history lesson, and much more. Recorded live at The Rondo in Windsor, ON.

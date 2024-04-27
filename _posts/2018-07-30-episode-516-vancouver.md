@@ -13,6 +13,7 @@ permalink: /episode/516/
 quote: I’m worried about dry humping
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: eb47477a-8901-4e2c-be8f-e0e7e688b135
 ---
 
 Debra gets her period, Chris writes a crime novel, Jayda falls in love at first sight, and much more. Recorded live at the York Theatre in Vancouver.

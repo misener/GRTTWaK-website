@@ -13,6 +13,7 @@ permalink: /episode/512/
 quote: I will burn you with my flaming positivity
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 4f71f534-ca9e-4c93-8ef6-25c114af9697
 ---
 
 Lori writes a fan letter to New Kids on the Block, Simone runs for student government, Aerlie and Jolene share a forbidden friendship, and much more. Recorded live at the Kingston Canadian Film Festival.

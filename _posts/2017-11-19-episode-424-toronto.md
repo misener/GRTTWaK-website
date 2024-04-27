@@ -13,6 +13,7 @@ permalink: /episode/424/
 quote: You can't moose hunt for a living
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: c7ba8e07-b067-47b5-ba3f-0ee4cb542c1f
 ---
 
 Trevor fights Dracula, Peggy writes for her friend's zine, Ryan is valedictorian for the class of '96, and much more. Recorded live at the Hot Docs Podcast Festival in Toronto.

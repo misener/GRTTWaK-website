@@ -11,6 +11,7 @@ quote: Wearing a cape and farting
 redirect_from: /2015/12/episode-226-wearing-a-cape-and-farting-winnipeg/
 season: 2
 simplecast_episode_id: 27734
+simplecast_uid: 3a9d7d72-60b3-41fc-9eab-34cc197855e9
 ---
 
 Angie finds out why lingerie is the devil, Inayat explains how to defeat bullies, Brady recounts an Olympic drug scandal, and much more. Recorded live at the Park Theatre in Winnipeg, MB.

@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 616
-quote: "A burning furnace of hatred"
-city: Victoria
-permalink: /episode/616/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Victoria
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR2408411670
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 616
+permalink: /episode/616/
+quote: A burning furnace of hatred
+simplecast_episode_id: XXXX
+simplecast_uid: 2ff7ce8f-e7ac-43ca-b840-59054572dad4
 ---
 
 Zebariah hates Bill Gates, Haidee hates two of her friends, Loreen gives her sister a very unusual birthday card, and much more. Recorded live at the Victoria Event Centre in Victoria.

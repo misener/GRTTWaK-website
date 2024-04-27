@@ -11,6 +11,7 @@ quote: We are getting away with murder since you left
 redirect_from: /2015/09/episode-220-we-are-getting-away-with-murder-since-you-left-edmonton/
 season: 2
 simplecast_episode_id: 27728
+simplecast_uid: b2e0d7bf-b880-47c4-b97d-bd8555009f90
 ---
 
 A report on flying cows, an acrostic poem music video request, and a collection of bizarre elementary school aphorisms. Recorded live at the Mercury Room in Edmonton, AB.

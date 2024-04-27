@@ -10,6 +10,7 @@ permalink: /episode/316/
 quote: What's with all these freaking nudists?
 season: 3
 simplecast_episode_id: 43576
+simplecast_uid: 422e95e9-901d-45ae-aefb-56f7bedafb14
 ---
 
 Nikki fights to end cruelty in nursery rhymes, Brent is different when he's alone, Chris watches late-night erotica on TV, and much more. Recorded live at the [Tranzac](http://www.tranzac.org/) in Toronto, ON

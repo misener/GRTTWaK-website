@@ -10,6 +10,7 @@ permalink: /episode/302/
 quote: Everyone thinks I'm a pothead
 season: 3
 simplecast_episode_id: 27737
+simplecast_uid: ffcf6b13-4324-4e0a-b6c8-37347ba4dffd
 ---
 
 Misha predicts his own death, Jeffrey obsesses about goldfish, Sarah worries that people think she's a pothead, and much more. Recorded live at La Sala Rossa in Montréal, QC.

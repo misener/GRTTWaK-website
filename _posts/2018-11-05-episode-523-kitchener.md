@@ -13,6 +13,7 @@ permalink: /episode/523/
 quote: Once upon a time in Barfland
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 186d7249-0ac2-4fe7-8411-9273f52effdd
 ---
 
 Stephanie shops for underwear, Sean re-writes "The Three Little Pigs," Tanis dreams of Jonathan Brandis, and much more. Recorded live at [The Walper Hotel](http://walper.ca) in Kitchener.

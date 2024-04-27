@@ -11,6 +11,7 @@ quote: I will not attack Nicholas
 redirect_from: /2015/11/episode-225-i-will-not-attack-nicholas-london/
 season: 2
 simplecast_episode_id: 27733
+simplecast_uid: b2fabfb9-2993-4dc4-98bb-4b5316777972
 ---
 
 Angsty breakup poetry, an interview with a “dirty old man,” and World War 3 at Santa’s house. Recorded live at the London Music Club in London, ON.

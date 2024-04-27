@@ -11,6 +11,7 @@ quote: I was 9, but I was tough
 redirect_from: /2015/01/201-montreal/
 season: 2
 simplecast_episode_id: 27709
+simplecast_uid: 63fa52ec-2196-46cd-acba-7c5f8fbcfa70
 ---
 
 Teenage existential angst, a visit with Ronald Reagan, and a few questions about Jesus. Recorded live at La Vitrola in Montreal, QC.

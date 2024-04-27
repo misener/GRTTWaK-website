@@ -10,6 +10,7 @@ permalink: /episode/411/
 quote: Joey the Hormone
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 2e09c4fc-836f-497d-8368-be793dbb91f8
 ---
 
 Kate shaves her armpits, Jeffrey meets a religious blood cell, Mary publicly shames her father, and much more. Recorded live at La Sala Rossa in Montréal.

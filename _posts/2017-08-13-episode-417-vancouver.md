@@ -10,6 +10,7 @@ permalink: /episode/417/
 quote: Kiss virgin
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: cd114607-79bb-4394-8594-2fa9740e8c63
 ---
 
 Ivy puts a flashlight in her mouth, Alex shares a jealous teen love letter, Jasmin kisses a boy in Stanley Park, and much more. Recorded live at the Rio Theatre in Vancouver.

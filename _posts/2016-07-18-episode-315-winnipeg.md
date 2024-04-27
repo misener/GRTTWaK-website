@@ -10,6 +10,7 @@ permalink: /episode/315/
 quote: We play smoochie-pie on the couch
 season: 3
 simplecast_episode_id: 42531
+simplecast_uid: 1f1f7f58-db8d-4445-be16-8723e87f2ae8
 ---
 
 Lexi visits the Czech Republic, Gabrielle finds herself in a love square, Carson meets the monster from the Black Lagoon, and much more. Recorded live at [The Park Theare](http://myparktheatre.com/) in Winnipeg, MB.

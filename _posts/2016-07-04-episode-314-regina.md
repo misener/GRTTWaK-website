@@ -10,6 +10,7 @@ permalink: /episode/314/
 quote: You stole my electron
 season: 3
 simplecast_episode_id: 41287
+simplecast_uid: fe5b4c2b-e155-4dd5-b994-6cdb9c75531b
 ---
 
 Evan writes a letter to Wayne's World, Sabrina tells a terrifying tale about a murderous English teacher, Kaylee grabs her crush's balls, and much more. Recorded live at the [Artesian](http://www.artesianon13th.ca/) in Regina, SK.

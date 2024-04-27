@@ -13,6 +13,7 @@ permalink: /episode/525/
 quote: Make the bed creak
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 0485d85c-6ded-40b3-a7a4-16f6e0a86f09
 ---
 
 Vicky writes a letter to all the boys in the world, Erica reviews a Weird Al Yankovic concert, Jane wonders about the future, and much more. Recorded live at the Royal Cinema in Toronto in partnership with [The Word on the Street Festival](https://thewordonthestreet.ca/toronto/).

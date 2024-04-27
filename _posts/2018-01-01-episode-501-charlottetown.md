@@ -13,6 +13,7 @@ permalink: /episode/501/
 quote: Indolent people with tacky ideas
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 849f8635-b7f8-4360-9e61-48e9c6dcfdad
 ---
 
 Em explains the perils of pornography, Wendy writes long-distance love letters, Chet imagines villainous owls, and much more. Recorded live at the Florence Simmons Performance Hall in Charlottetown.

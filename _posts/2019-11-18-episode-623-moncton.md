@@ -1,16 +1,16 @@
 ---
-categories: episodes
-number: 623
-quote: "Mr. Sexy wears a thong"
-city: Moncton
-permalink: /episode/623/
-simplecast_episode_id: XXXX
 art19_id: XXXX
+categories: episodes
+city: Moncton
+episode_link_apple: null
+episode_link_radiopublic: null
+episode_link_spotify: null
 megaphone_uid: GUR4560009271
-
-episode_link_apple: 
-episode_link_spotify: 
-episode_link_radiopublic: 
+number: 623
+permalink: /episode/623/
+quote: Mr. Sexy wears a thong
+simplecast_episode_id: XXXX
+simplecast_uid: 3e45f3b4-a5a7-4c17-ad27-a1a25f1be891
 ---
 
 Amanda stinks up her school, Kate imagines a US-Canada war, Kayla describes Mr. Sexy, and much more. Recorded live at The Caveau in Moncton.

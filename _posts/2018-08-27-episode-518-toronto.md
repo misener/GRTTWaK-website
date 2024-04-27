@@ -13,6 +13,7 @@ permalink: /episode/518/
 quote: Grandma slept in her bed naked
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: ca2da34b-c218-427a-bea5-59c94233133a
 ---
 
 Leah accepts an Oscar, Dylan starts a horse club, Brian gets a blood test at camp, and much more. Recorded live at the Royal Cinema in Toronto.

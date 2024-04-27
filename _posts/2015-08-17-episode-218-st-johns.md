@@ -10,6 +10,7 @@ quote: Be careful of anyone named Trina
 redirect_from: /2015/08/episode-218-be-careful-of-anyone-named-trina-st-johns/
 season: 2
 simplecast_episode_id: 27726
+simplecast_uid: 7138dea5-ab54-4abb-b1dd-7514be4d2b06
 ---
 
 Childhood revenge fantasies, a fake newspaper article, and a journal entry written directly to God. Recorded live at The Rocket Room in St. John's, NL.

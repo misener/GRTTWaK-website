@@ -10,6 +10,7 @@ permalink: /episode/421/
 quote: To bathe or not to bathe?
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: af43bb1a-650a-4718-8e53-be65f6951530
 ---
 
 Jordan is outraged by citrus fruit, Millie explains how to live with a kangaroo, Jeannine writes a poem about hygiene, and much more. Recorded live at The Arden Theatre in St. Albert.

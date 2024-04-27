@@ -13,6 +13,7 @@ permalink: /episode/426/
 quote: It touched my feelings like a sledgehammer
 season: 4
 simplecast_episode_id: XXXX
+simplecast_uid: 8bbf6ab4-8660-49ad-a33f-6b4a580ea06b
 ---
 
 James writes a letter to Prime Minister Joe Clark, Mélanie crushes over MSN, Lisa predicts the future, and much more. Recorded live at Market Hall Performing Arts Centre in Peterborough.

@@ -13,6 +13,7 @@ permalink: /episode/507/
 quote: I wore my hot pants
 season: 5
 simplecast_episode_id: XXXX
+simplecast_uid: 89a788d6-e3ad-406c-afc3-3ab5c679f323
 ---
 
 Jessica obsesses over Paula Abdul, Emma imagines being Prime Minister, Will shares a sci-fi horror story, and much more. Recorded live at The Finlandia Club in Thunder Bay.
