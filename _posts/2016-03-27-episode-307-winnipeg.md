@@ -6,6 +6,7 @@ episode: 7
 guid: b46cd4ea-ca34-4d94-bbe2-b484de8ce46a
 megaphone_uid: GUR3237168893
 number: 307
+spotify_episode_id: 42UjJCu7i7JzRLNmTpbJ0N
 permalink: /episode/307/
 quote: I hugged with girls today
 season: 3

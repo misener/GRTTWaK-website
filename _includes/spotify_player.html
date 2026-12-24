@@ -1,0 +1,9 @@
+{% comment %}
+Spotify player, the same one Spotify for Creators' embed code resolves to.
+Pass id (a post's spotify_episode_id) for one episode, or nothing for the whole show.
+{% endcomment %}
+{% if include.id %}
+<iframe src="https://open.spotify.com/embed/episode/{{ include.id }}" title="Spotify episode player" width="100%" height="152" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+{% else %}
+<iframe src="https://open.spotify.com/embed/show/0tKu6eD6VDfxboZoWd0j6H" title="Spotify show player" width="100%" height="352" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+{% endif %}

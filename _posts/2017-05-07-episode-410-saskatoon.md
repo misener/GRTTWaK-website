@@ -6,6 +6,7 @@ episode: 10
 guid: gid://art19-episode-locator/V0/Zm-_0r02zXjn8XBVTmXTweaWZWBsXvkh4K7JWg6Jpgw
 megaphone_uid: GUR7287824571
 number: 410
+spotify_episode_id: 3t8mhmTi4mvMSBP5bgOaL9
 permalink: /episode/410/
 quote: Peanut butter is my universe
 season: 4

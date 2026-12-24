@@ -6,6 +6,7 @@ episode: 3
 guid: e9d9eebb-83ca-4927-a6c3-5863aee2be7a
 megaphone_uid: GUR3200395819
 number: 403
+spotify_episode_id: 0n95a1PuhPobpT3qOfmtYF
 permalink: /episode/403/
 quote: Smiling is an infectious disease
 season: 4

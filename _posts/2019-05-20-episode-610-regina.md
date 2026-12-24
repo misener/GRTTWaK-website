@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR6758049983
 number: 610
+spotify_episode_id: 75UdP6Yvl2FwU8hKeRoQo0
 permalink: /episode/610/
 quote: My hormones were flying
 simplecast_episode_id: XXXX

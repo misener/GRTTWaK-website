@@ -6,6 +6,7 @@ episode: 13
 guid: gid://art19-episode-locator/V0/q_e3hk05-HgCmhE3s3cokdmxiqDxX8ODy7Me5jeo4Fk
 megaphone_uid: GUR8542591216
 number: 413
+spotify_episode_id: 14ienKBRiAtyYaPr0aZ2Ki
 permalink: /episode/413/
 quote: You are not a beefcake
 season: 4

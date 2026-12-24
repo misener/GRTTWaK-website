@@ -6,6 +6,7 @@ episode: 6
 guid: gid://art19-episode-locator/V0/r4t4puqPLGjgiM0eUS7qH2TWeoEL-3aUFLyJmLyM3WE
 megaphone_uid: GUR7560488947
 number: 406
+spotify_episode_id: 13X3VZ5PaVTV62yn0EKMPP
 permalink: /episode/406/
 quote: My mom is nice. My dad is OK.
 season: 4

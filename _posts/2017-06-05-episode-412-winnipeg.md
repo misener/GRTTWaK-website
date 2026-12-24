@@ -6,6 +6,7 @@ episode: 12
 guid: gid://art19-episode-locator/V0/1ynAUREbgBSt96OmPMbCaYLPeN_ZRiUV2dCwmqBggAU
 megaphone_uid: GUR1735355483
 number: 412
+spotify_episode_id: 1NPHisTgpDRAwVNZYq6xJD
 permalink: /episode/412/
 quote: He went to Uranus
 season: 4

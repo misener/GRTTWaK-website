@@ -6,6 +6,7 @@ episode: 20
 guid: tag:soundcloud,2010:tracks/223729240
 megaphone_uid: GUR7503147959
 number: 220
+spotify_episode_id: 6jYuJaHwrLcTYaKQaTr1dH
 permalink: /episode/220/
 quote: We are getting away with murder since you left
 redirect_from: /2015/09/episode-220-we-are-getting-away-with-murder-since-you-left-edmonton/

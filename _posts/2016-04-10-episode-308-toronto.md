@@ -6,6 +6,7 @@ episode: 8
 guid: fad852d7-26d1-49ec-99ba-76e76b4f60e9
 megaphone_uid: GUR3961559858
 number: 308
+spotify_episode_id: 6AMqKU87p9ZWKXa7qpf0Kb
 permalink: /episode/308/
 quote: Nothing is sexier than teamwork
 season: 3

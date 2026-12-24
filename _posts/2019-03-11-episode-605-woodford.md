@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR4332614540
 number: 605
+spotify_episode_id: 3lZjxf5luP64XeJlu6n7is
 permalink: /episode/605/
 quote: Get down and party
 simplecast_episode_id: XXXX

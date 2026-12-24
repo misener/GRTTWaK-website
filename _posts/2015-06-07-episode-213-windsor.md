@@ -5,6 +5,7 @@ episode: 13
 guid: tag:soundcloud,2010:tracks/209265979
 megaphone_uid: GUR8841944849
 number: 213
+spotify_episode_id: 5Pk2bdYAiMQmlAD41MiQpo
 permalink: /episode/213/
 quote: You live and you learn
 redirect_from: /2015/06/episode-213/

@@ -6,6 +6,7 @@ episode: 22
 guid: gid://art19-episode-locator/V0/2rfwNySFNWxFbZUnEOFon5j5IT6QcpykePpTNiAxJwg
 megaphone_uid: GUR7519286778
 number: 422
+spotify_episode_id: 7pd4fq9usgv0yCWr2Wy2Uv
 permalink: /episode/422/
 quote: Witch with a capital B
 season: 4

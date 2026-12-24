@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR2498126899
 number: 622
+spotify_episode_id: 7rBs5QBiAqend6pOkD5Jpm
 permalink: /episode/622/
 quote: I need adventure
 simplecast_episode_id: XXXX

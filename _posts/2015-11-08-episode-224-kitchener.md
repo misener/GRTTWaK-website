@@ -6,6 +6,7 @@ episode: 24
 guid: tag:soundcloud,2010:tracks/232176556
 megaphone_uid: GUR1046060939
 number: 224
+spotify_episode_id: 4wy6D7XUkDZniuL26lnKQr
 permalink: /episode/224/
 quote: A pornographic magazine hidden in a pile of wood
 redirect_from: /2015/11/episode-224-a-pornographic-magazine-hidden-in-a-pile-of-wood-kitchener/

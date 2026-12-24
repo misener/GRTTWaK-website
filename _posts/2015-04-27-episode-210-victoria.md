@@ -5,6 +5,7 @@ episode: 10
 guid: tag:soundcloud,2010:tracks/202704676
 megaphone_uid: GUR6501855180
 number: 210
+spotify_episode_id: 2xK4uT3h4F5GpeC8BAj8jR
 permalink: /episode/210/
 quote: Fires are not nice! Fires hurt!
 redirect_from: /2015/04/episode-210-fires-are-not-nice-fires-hurt-victoria/

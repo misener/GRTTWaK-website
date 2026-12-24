@@ -6,6 +6,7 @@ episode: 23
 guid: tag:soundcloud,2010:tracks/230022971
 megaphone_uid: GUR7611303768
 number: 223
+spotify_episode_id: 2kRuBONiWyfVOYX4FdbsGv
 permalink: /episode/223/
 quote: Wieners are stupid and so is health class
 redirect_from: /2015/10/episode-223-wieners-are-stupid-and-so-is-health-class-ottawa/

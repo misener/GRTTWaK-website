@@ -6,6 +6,7 @@ episode: 16
 guid: ca69970c-1fe7-4ab2-8849-348df93eea56
 megaphone_uid: GUR7128311746
 number: 316
+spotify_episode_id: 6AmhMBxbsLdMXBGWM6uOZz
 permalink: /episode/316/
 quote: What's with all these freaking nudists?
 season: 3

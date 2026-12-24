@@ -8,6 +8,7 @@ episode_link_radiopublic: null
 episode_link_spotify: 5zFl5PSMtynRztaErZbQh2
 megaphone_uid: GUR6843530434
 number: 608
+spotify_episode_id: 5zFl5PSMtynRztaErZbQh2
 permalink: /episode/608/
 quote: Puberty has taken her
 simplecast_episode_id: XXXX

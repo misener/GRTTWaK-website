@@ -9,6 +9,7 @@ episode_link_spotify: 2SjTfpAG1bRnk3bGgVFvRD
 guid: gid://art19-episode-locator/V0/Xz2XBs_57qTpeSbohAw2TXeU4GJRn4YK5NGo-HMp-oQ
 megaphone_uid: GUR9932221204
 number: 426
+spotify_episode_id: 2SjTfpAG1bRnk3bGgVFvRD
 permalink: /episode/426/
 quote: It touched my feelings like a sledgehammer
 season: 4

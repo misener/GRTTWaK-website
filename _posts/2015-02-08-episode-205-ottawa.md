@@ -5,6 +5,7 @@ episode: 5
 guid: tag:soundcloud,2010:tracks/190185567
 megaphone_uid: GUR2865372725
 number: 205
+spotify_episode_id: 2lOmyNCZFuAeQORwx792Dy
 permalink: /episode/205/
 quote: Hayrides and other indignities
 redirect_from: /2015/02/episode-205-hayrides-indignities-ottawa/

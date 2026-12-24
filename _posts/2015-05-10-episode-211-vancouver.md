@@ -5,6 +5,7 @@ episode: 11
 guid: tag:soundcloud,2010:tracks/204842196
 megaphone_uid: GUR5962529107
 number: 211
+spotify_episode_id: 2XX3v5EZ8uNbgpj1mqZxgT
 permalink: /episode/211/
 quote: Stabbing each other with our insecurities
 redirect_from: /2015/05/211-stabbing-each-other-with-our-insecurities-vancouver/

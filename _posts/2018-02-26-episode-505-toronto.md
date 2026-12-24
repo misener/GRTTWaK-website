@@ -9,6 +9,7 @@ episode_link_spotify: 1DHo935Dsd81JK0mwhqJoX?
 guid: gid://art19-episode-locator/V0/K0DR86L2FGSWJqXnFko67uLeOWgcWXxt8462HUdV-LY
 megaphone_uid: GUR6178295918
 number: 505
+spotify_episode_id: 1DHo935Dsd81JK0mwhqJoX
 permalink: /episode/505/
 quote: Orange juice douche
 season: 5

@@ -5,6 +5,7 @@ episode: 12
 guid: tag:soundcloud,2010:tracks/207033661
 megaphone_uid: GUR3018519001
 number: 212
+spotify_episode_id: 5FujVvkIP0t7prHzGWnoFu
 permalink: /episode/212/
 quote: Mom always said MSN was the devil
 redirect_from: /2015/05/episode-212-mom-always-said-msn-was-the-devil-toronto/

@@ -6,6 +6,7 @@ episode: 19
 guid: gid://art19-episode-locator/V0/cdkdk-eOHK-jGE2JKoeqj9oT0iXtL6nEHWbLiyLQcRQ
 megaphone_uid: GUR9345388428
 number: 419
+spotify_episode_id: 7KiMIIIDbBuBFjw3m2CiRY
 permalink: /episode/419/
 quote: Ten things I love about Matt
 season: 4

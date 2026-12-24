@@ -6,6 +6,7 @@ episode: 17
 guid: gid://art19-episode-locator/V0/UfICL_B1lC59hVTUeIXdpLyP-NT-zztD83oz1PFxnIE
 megaphone_uid: GUR2932820973
 number: 417
+spotify_episode_id: 51XwwhlnduJy7ve2n2wveV
 permalink: /episode/417/
 quote: Kiss virgin
 season: 4

@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR2876865457
 number: 612
+spotify_episode_id: 3zUDzPmtlF7gR2mhJFMdqz
 permalink: /episode/612/
 quote: How dirty are you?
 simplecast_episode_id: XXXX

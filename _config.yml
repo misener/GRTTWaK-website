@@ -49,6 +49,21 @@ defaults:
     values:
       layout: "episode"
 
+include:
+  - _redirects
+
+# Not part of the website (added to Jekyll's default excludes)
+exclude:
+  - CLAUDE.md
+  - Readme.md
+  - LICENSE.md
+  - CNAME
+  - wrangler.jsonc
+  - megaphone-podcast-example.xml
+  - "*.zip"
+  # Over Cloudflare's 25 MiB asset limit: served from R2, see _redirects
+  - mp3/cbc
+
 collections:
   events_upcoming:
     output: true

@@ -5,6 +5,7 @@ episode: 8
 guid: tag:soundcloud,2010:tracks/198318444
 megaphone_uid: GUR9211010827
 number: 208
+spotify_episode_id: 1J5RfXpJDkhtRVHuYrTV9O
 permalink: /episode/208/
 quote: Backslide into lust
 redirect_from: /2015/03/episode-208-backslide-into-lust-calgary/

@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR2679478462
 number: 621
+spotify_episode_id: 5p1NExXHkG1aGIG4Rvfl0s
 permalink: /episode/621/
 quote: Kissed by a wet donkey
 simplecast_episode_id: XXXX

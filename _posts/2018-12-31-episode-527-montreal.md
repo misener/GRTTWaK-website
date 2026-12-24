@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/N3rfSV7FTX6l_SjRzSWhD6dWKiVhDkeZxMDhqd_P6P8
 megaphone_uid: GUR2313237917
 number: 527
+spotify_episode_id: 7HPAi236x5FtkyuTSM9xz3
 permalink: /episode/527/
 quote: The Republic of Dad
 season: 5

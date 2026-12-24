@@ -5,6 +5,7 @@ episode: 7
 guid: tag:soundcloud,2010:tracks/196057701
 megaphone_uid: GUR8235458518
 number: 207
+spotify_episode_id: 6GW4vN1gBkUMMMpWYInqfM
 permalink: /episode/207/
 quote: Half-baked psycho pervert
 redirect_from: /2015/03/episode-207-half-baked-psycho-pervert-banff/

@@ -6,6 +6,7 @@ episode: 23
 guid: dc003e69-093e-4f6f-8b5d-f024831c1e38
 megaphone_uid: GUR4675962818
 number: 323
+spotify_episode_id: 0SiiP9JM0CaXfYhSO7oRhN
 permalink: /episode/323/
 quote: Looks old in a hot way
 season: 3

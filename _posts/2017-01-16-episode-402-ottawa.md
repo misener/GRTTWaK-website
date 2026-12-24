@@ -6,6 +6,7 @@ episode: 2
 guid: d140f142-cdce-4b7a-89ae-6de3a9fab01a
 megaphone_uid: GUR7482408970
 number: 402
+spotify_episode_id: 7AwYQGsw0goNqwPqSPRPFS
 permalink: /episode/402/
 quote: Homemade birth movies
 season: 4

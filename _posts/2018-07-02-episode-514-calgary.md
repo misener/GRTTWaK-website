@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/ajm8XUgN-OFCgqUj97nZV-s4K0blXx9RNMXdZhLa-iI
 megaphone_uid: GUR1346090037
 number: 514
+spotify_episode_id: 4nmCOvgbH1iQLfOOzaaISk
 permalink: /episode/514/
 quote: A handy turn of events
 season: 5

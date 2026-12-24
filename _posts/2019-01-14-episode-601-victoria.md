@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/XxxfnOoaaZYxYaCsYr5ucrUVZhNDlOUF37fpScar8tQ
 megaphone_uid: GUR1599849010
 number: 601
+spotify_episode_id: 1vXDottnujI8Us8aAJAfEi
 permalink: /episode/601/
 quote: Punk rock is today’s revolution
 season: 6

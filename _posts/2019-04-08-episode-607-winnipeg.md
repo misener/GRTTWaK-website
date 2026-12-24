@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR4683352866
 number: 607
+spotify_episode_id: 1AugHPF3Qvj9KXef5ljMDB
 permalink: /episode/607/
 quote: Let the devil take my soul
 simplecast_episode_id: XXXX

@@ -9,6 +9,7 @@ episode_link_spotify: 4u5S5lbtFbh5Pj61A4xvLg
 guid: gid://art19-episode-locator/V0/-fPBqCw0zs009-MHr30SUdDqN52rpyj0m5eSB_v9Wq8
 megaphone_uid: GUR6738068309
 number: 501
+spotify_episode_id: 4u5S5lbtFbh5Pj61A4xvLg
 permalink: /episode/501/
 quote: Indolent people with tacky ideas
 season: 5

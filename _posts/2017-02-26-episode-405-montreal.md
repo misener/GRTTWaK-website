@@ -6,6 +6,7 @@ episode: 5
 guid: ef029d9f-9666-4387-a698-68c693eb25db
 megaphone_uid: GUR3424235612
 number: 405
+spotify_episode_id: 4mRQK6gCYP5zcqhd0cbjRE
 permalink: /episode/405/
 quote: I will now talk about my sorrows
 season: 4

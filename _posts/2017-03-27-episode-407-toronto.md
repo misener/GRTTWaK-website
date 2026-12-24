@@ -6,6 +6,7 @@ episode: 7
 guid: gid://art19-episode-locator/V0/V3s-t3RkXk3o4CqhP3OmX32ScIZjGERqo1gwP6yQg8A
 megaphone_uid: GUR9371519190
 number: 407
+spotify_episode_id: 45Cuo86XcIXeHlQaXIuixN
 permalink: /episode/407/
 quote: Love is like a terrifying blanket
 season: 4

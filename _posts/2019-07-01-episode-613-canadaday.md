@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR1012207898
 number: 613
+spotify_episode_id: 2RKK5OqcZEI2AK7VezUfYE
 permalink: /episode/613/
 quote: The Great White North
 simplecast_episode_id: XXXX

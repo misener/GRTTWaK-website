@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR5001823017
 number: 603
+spotify_episode_id: 1XhOIDL2OYuYFKboXB4F2Y
 permalink: /episode/603/
 quote: Passion at its finest"
 season: 6

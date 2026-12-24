@@ -5,6 +5,7 @@ episode: 3
 guid: tag:soundcloud,2010:tracks/186713413
 megaphone_uid: GUR7399841668
 number: 203
+spotify_episode_id: 0QiLoPIbiKHCozEoI8L9bJ
 permalink: /episode/203/
 quote: My new nickname is 'mouth'
 redirect_from: /2015/01/episode-203-new-nickname-mouthtoronto/

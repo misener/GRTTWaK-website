@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR1448630204
 number: 604
+spotify_episode_id: 70nVTGh55rvfIXwJBQ0k4e
 permalink: /episode/604/
 quote: Hunting for Yowies
 simplecast_episode_id: XXXX

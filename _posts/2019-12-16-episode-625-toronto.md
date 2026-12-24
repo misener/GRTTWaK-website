@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR1286472167
 number: 625
+spotify_episode_id: 6CycIrWbDlHDJWVrd0xT1v
 permalink: /episode/625/
 quote: Hugs and kisses aren't enough
 simplecast_episode_id: XXXX

@@ -6,6 +6,7 @@ episode: 23
 guid: gid://art19-episode-locator/V0/EHAycAHXw47ZZNpogXk-UOce-JO1npM2AvSln3RRoKM
 megaphone_uid: GUR6281466141
 number: 423
+spotify_episode_id: 4fA5NoYQWHGePHsgQym985
 permalink: /episode/423/
 quote: Naked hugs are the best
 season: 4

@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/d4rnaoQ0ANWhSfKvd61hWU-d6sih4ZqtEEYt585D9V0
 megaphone_uid: GUR4516032137
 number: 516
+spotify_episode_id: 1BqXm4nrvTaB2EYLHJ584w
 permalink: /episode/516/
 quote: I’m worried about dry humping
 season: 5

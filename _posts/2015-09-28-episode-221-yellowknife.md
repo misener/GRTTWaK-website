@@ -6,6 +6,7 @@ episode: 21
 guid: tag:soundcloud,2010:tracks/225859016
 megaphone_uid: GUR8974331092
 number: 221
+spotify_episode_id: 46QJqZeMX2P4Ut3sxGctvF
 permalink: /episode/221/
 quote: Gone are my days of hedonism and mediocrity
 redirect_from: /2015/09/episode-221-gone-are-my-days-of-hedonism-and-mediocrity-yellowknife/

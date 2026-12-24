@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/jIZk9s_rFTQY6AAWqxvl8DVXW2coJLfAvROxQPwuCYk
 megaphone_uid: GUR8830070983
 number: 512
+spotify_episode_id: 5RBsIKVTWkNtHMVqp5KDex
 permalink: /episode/512/
 quote: I will burn you with my flaming positivity
 season: 5

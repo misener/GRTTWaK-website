@@ -6,6 +6,7 @@ episode: 15
 guid: aef8ce8c-f260-4c27-bd2f-9e16de868054
 megaphone_uid: GUR7982531054
 number: 315
+spotify_episode_id: 1bORRnUyuvidE16UB5O0YW
 permalink: /episode/315/
 quote: We play smoochie-pie on the couch
 season: 3

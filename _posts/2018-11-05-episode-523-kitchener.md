@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/2v9GSwDpPKsHIbt-ex3LKEO5GyEsSAF0IZF1_0nCdGA
 megaphone_uid: GUR1971985548
 number: 523
+spotify_episode_id: 4YFuNDsgXMRTUD3XXlZls6
 permalink: /episode/523/
 quote: Once upon a time in Barfland
 season: 5

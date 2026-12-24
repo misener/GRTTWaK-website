@@ -9,6 +9,7 @@ episode_link_spotify: 17TYsMVEXFVf6BdqnI6F7L
 guid: gid://art19-episode-locator/V0/0EcJ1WD3I4KckFAFFGKJprLBoWy4smPtIqr-pBKYQmY
 megaphone_uid: GUR3865385087
 number: 503
+spotify_episode_id: 17TYsMVEXFVf6BdqnI6F7L
 permalink: /episode/503/
 quote: One big, long, painful, adolescent experiment
 season: 5

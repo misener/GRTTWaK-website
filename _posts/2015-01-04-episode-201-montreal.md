@@ -6,6 +6,7 @@ episode: 1
 guid: tag:soundcloud,2010:tracks/184531932
 megaphone_uid: GUR1620009676
 number: 201
+spotify_episode_id: 1iTu2WDBCD31on0laFf0dt
 permalink: /episode/201/
 quote: I was 9, but I was tough
 redirect_from: /2015/01/201-montreal/

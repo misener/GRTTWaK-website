@@ -6,6 +6,7 @@ episode: 22
 guid: 8e3482ea-e5a8-464a-afaa-f8cd23b09075
 megaphone_uid: GUR1825308275
 number: 322
+spotify_episode_id: 7irVwGsftPKpt1r0vor2LA
 permalink: /episode/322/
 published: true
 quote: We're not dating. We're just in love with each other.

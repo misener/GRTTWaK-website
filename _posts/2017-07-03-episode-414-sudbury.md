@@ -6,6 +6,7 @@ episode: 14
 guid: gid://art19-episode-locator/V0/4LedjK25a9l7sps8-0CEldQI2BG2cw4tpPop_yhKwVk
 megaphone_uid: GUR5758933409
 number: 414
+spotify_episode_id: 2SqPYHRb8lripFc1G3qhzS
 permalink: /episode/414/
 quote: I practically broke my butt
 season: 4

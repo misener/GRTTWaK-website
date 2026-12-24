@@ -70,44 +70,7 @@ redirect_from:
     <span class="post-date">{{ post.date | date_to_string }}</span>
 
 
-    {% if post.simplecast_uid %}
-
-    <iframe height="200px" width="100%" frameborder="no" scrolling="no" seamless
-      src="https://player.simplecast.com/{{ post.simplecast_uid }}?dark=false"></iframe>
-
-    {% elsif post.megaphone_uid %}
-
-    <iframe frameborder="no" height="200" scrolling="no" src="https://player.megaphone.fm/{{ post.megaphone_uid }}"
-      width="100%"></iframe>
-
-    {% elsif post.art19_id %}
-
-    <div id="episodes-page-{{ page.number }}" class="art19-web-player awp-medium awp-theme-light-custom"
-      data-episode-id="{{ post.art19_id }}" data-primary-color="#f37749" data-emit-events="true"
-      data-bt-series-id="a160bd44-67e2-11e7-b61d-0e6e2408d686" data-bt-guid={% if post.guid %}"{{ post.guid }}"{% else
-      %}"{{ post.art19_id }}"{% endif %}
-      data-bt-episode-title="{{ post.number }}: &quot;{{ post.quote }}&quot; ({{ post.city }})"
-      data-bt-episode-author="Grownups Read Things They Wrote as Kids"></div>
-
-    {% elsif post.soundcloud_id %}
-    <iframe width="100%" height="166" scrolling="no" frameborder="no"
-      src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/{{ post.soundcloud_id }}&amp;color=f37749&amp;auto_play=false&amp;hide_related=false&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false"></iframe>
-
-    {% elsif post.simplecast_episode_id %}
-    {% assign episode_image = "/images/charlottetown_pano.jpg" %}
-    {% for static_file in site.static_files %}
-    {% capture path %}/{{ post.number | downcase }}.jpg{% endcapture %}
-    {% if static_file.path contains path and static_file.extname == ".jpg" %}
-    {% assign episode_image = static_file.path %}
-    {% break %}
-    {% endif %}
-    {% endfor %}
-
-    <a href="{{ post.url }}"><img src="{{ episode_image }}"></a>
-
-    <iframe frameborder='0' height='36px' scrolling='no' seamless
-      src='https://simplecast.com/e/{{ post.simplecast_episode_id }}?style=dark' width='100%'></iframe>
-    {% endif %}
+    {% include spotify_player.html id=post.spotify_episode_id %}
 
     <p>{{ post.excerpt }}</p>
 

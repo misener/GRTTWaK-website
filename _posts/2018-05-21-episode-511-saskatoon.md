@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/wVSHScmShilSl-CXAw6Ttz0bGz7IWFCFz1cpDWudnhU
 megaphone_uid: GUR6430961913
 number: 511
+spotify_episode_id: 34JzcFzlj4bgCmtxFReKtM
 permalink: /episode/511/
 quote: Arousal ≠ chastity
 season: 5

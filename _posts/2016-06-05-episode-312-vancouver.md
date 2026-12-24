@@ -6,6 +6,7 @@ episode: 12
 guid: 6d278fd0-4e6c-4745-9994-8dd369092a05
 megaphone_uid: GUR2272895658
 number: 312
+spotify_episode_id: 1iDyBwh6jK7N4arqZg7gB4
 permalink: /episode/312/
 quote: I'm not one of those psycho girls
 season: 3

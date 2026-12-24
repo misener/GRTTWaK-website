@@ -6,6 +6,7 @@ episode: 21
 guid: c96872d1-946f-4161-8c91-c279d650607f
 megaphone_uid: GUR7552055409
 number: 321
+spotify_episode_id: 6Ko6XdrSy5RxPtYB1c912p
 permalink: /episode/321/
 quote: My yearly love attack
 season: 3

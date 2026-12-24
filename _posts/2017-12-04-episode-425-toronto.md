@@ -9,6 +9,7 @@ episode_link_spotify: 56ix00yoFGy3nHJKqMZYQc
 guid: gid://art19-episode-locator/V0/5XozeGZ6UYYIVGs_u0gZrc-bV4UtWD15LluJV6-IR1s
 megaphone_uid: GUR2053132028
 number: 425
+spotify_episode_id: 56ix00yoFGy3nHJKqMZYQc
 permalink: /episode/425/
 quote: Beating the bush
 season: 4

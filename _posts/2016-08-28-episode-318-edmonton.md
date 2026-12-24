@@ -6,6 +6,7 @@ episode: 18
 guid: 7e3addf6-835d-4c27-8e21-5d56a47be1a4
 megaphone_uid: GUR3643096525
 number: 318
+spotify_episode_id: 2WYcJSERdga3r21TtgFNMq
 permalink: /episode/318/
 quote: Who needs boobs? I don't.
 season: 3

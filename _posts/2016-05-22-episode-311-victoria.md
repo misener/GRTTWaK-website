@@ -6,6 +6,7 @@ episode: 11
 guid: 72a75c7e-45f8-40aa-8428-d8b20a1f86c6
 megaphone_uid: GUR5352565427
 number: 311
+spotify_episode_id: 0GBN8k0B9HnUdtNOuNjrv1
 permalink: /episode/311/
 quote: Don't let the bed bugs get you pregnant
 season: 3

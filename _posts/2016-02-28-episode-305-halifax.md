@@ -6,6 +6,7 @@ episode: 5
 guid: ed3863da-2f8d-4778-a9b2-e278766e3552
 megaphone_uid: GUR6090355935
 number: 305
+spotify_episode_id: 0EGWSXmvhxWWUSbo0aiDSM
 permalink: /episode/305/
 quote: At least I know I'm fertile
 season: 3

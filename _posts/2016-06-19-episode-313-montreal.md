@@ -6,6 +6,7 @@ episode: 13
 guid: 47e7cbfc-d0de-42da-9466-abd804c15a4e
 megaphone_uid: GUR5636144035
 number: 313
+spotify_episode_id: 5MUztn1QAGLaOBPnM6f887
 permalink: /episode/313/
 quote: Love me, bananas
 season: 3

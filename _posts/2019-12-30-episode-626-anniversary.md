@@ -1,6 +1,7 @@
 ---
 categories: episodes
 number: 626
+spotify_episode_id: 2mZvlnQBNNpqLqkM70SumS
 quote: "I don’t feel like celebrating"
 city: Anniversary Special
 permalink: /episode/626/

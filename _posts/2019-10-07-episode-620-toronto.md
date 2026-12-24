@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR9930294468
 number: 620
+spotify_episode_id: 3t5Gsf954ClUpFztu2GhV4
 permalink: /episode/620/
 quote: We only want each other for the kissing
 simplecast_episode_id: XXXX

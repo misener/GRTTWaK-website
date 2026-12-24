@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR2082175133
 number: 602
+spotify_episode_id: 6KYmRGWyR2Tt7JE99Ul98O
 permalink: /episode/602/
 quote: No better than a rag
 season: 6

@@ -6,6 +6,7 @@ episode: 14
 guid: e8bd9424-bd38-47d6-86b2-49fd2884d95d
 megaphone_uid: GUR8966746236
 number: 314
+spotify_episode_id: 25lgOBWMsrsKDzyHNdYCPy
 permalink: /episode/314/
 quote: You stole my electron
 season: 3

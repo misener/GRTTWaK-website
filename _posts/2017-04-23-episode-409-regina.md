@@ -6,6 +6,7 @@ episode: 9
 guid: gid://art19-episode-locator/V0/xtNWDoXWGdy58snR06wJrv-a1bMFhbg11inOBrlUXOs
 megaphone_uid: GUR8301876392
 number: 409
+spotify_episode_id: 3NBa2wj6DrwBXh8F1Xsbpq
 permalink: /episode/409/
 quote: I'm pretty sure I missed his lips
 season: 4

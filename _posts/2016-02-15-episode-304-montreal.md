@@ -6,6 +6,7 @@ episode: 4
 guid: tag:soundcloud,2010:tracks/247085854
 megaphone_uid: GUR6589717962
 number: 304
+spotify_episode_id: 0BVsO2cRNQXiQXLaWAbOdt
 permalink: /episode/304/
 quote: Nonfat lattes and decaf dreams
 season: 3

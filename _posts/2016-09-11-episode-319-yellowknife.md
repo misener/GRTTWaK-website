@@ -6,6 +6,7 @@ episode: 19
 guid: 1a080db8-97b1-4512-833d-11962f7bb351
 megaphone_uid: GUR3930405533
 number: 319
+spotify_episode_id: 2V9bZRf0apVlZCvxn6p5MI
 permalink: /episode/319/
 quote: The first time I'd seen a real one
 season: 3

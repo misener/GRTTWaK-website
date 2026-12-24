@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR4560009271
 number: 623
+spotify_episode_id: 5EkoYdoaCvzUXWHn73RLpU
 permalink: /episode/623/
 quote: Mr. Sexy wears a thong
 simplecast_episode_id: XXXX

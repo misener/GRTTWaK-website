@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR2120353585
 number: 617
+spotify_episode_id: 3W8SjXl00GHW4g4xQess0l
 permalink: /episode/617/
 quote: Mr. Sexy Legs
 simplecast_episode_id: XXXX

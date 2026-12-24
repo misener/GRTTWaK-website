@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: 61smBK8KFgOhwNpUfizG8d
 megaphone_uid: GUR2284512241
 number: 609
+spotify_episode_id: 61smBK8KFgOhwNpUfizG8d
 permalink: /episode/609/
 quote: Mom, put on some clothes!
 simplecast_episode_id: XXXX

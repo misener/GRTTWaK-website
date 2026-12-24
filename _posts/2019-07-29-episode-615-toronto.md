@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR9563865063
 number: 615
+spotify_episode_id: 77kDbhuDiRMGo7qxQCnoRU
 permalink: /episode/615/
 quote: I thought my mom was an alien
 simplecast_episode_id: XXXX

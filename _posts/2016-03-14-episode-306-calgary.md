@@ -6,6 +6,7 @@ episode: 6
 guid: 7d0e96c9-b057-4b31-adc7-01feece5be4f
 megaphone_uid: GUR4630380581
 number: 306
+spotify_episode_id: 0R1J0XWLH4GUG6tzzZBwYz
 permalink: /episode/306/
 quote: Virginity is like a birthday cake
 season: 3

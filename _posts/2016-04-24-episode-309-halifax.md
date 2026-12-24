@@ -6,6 +6,7 @@ episode: 9
 guid: 098c6804-2b37-40df-b262-6aeb30b056be
 megaphone_uid: GUR4536264506
 number: 309
+spotify_episode_id: 2RjeIjysuk0zJ76T18EumO
 permalink: /episode/309/
 quote: We looked and smelled deadly
 season: 3

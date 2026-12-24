@@ -5,6 +5,7 @@ episode: 4
 guid: tag:soundcloud,2010:tracks/187889506
 megaphone_uid: GUR6041672941
 number: 204
+spotify_episode_id: 49G6WJkVM0K7IPVfharbq6
 permalink: /episode/204/
 quote: I don't even know what hormones are!
 season: 2

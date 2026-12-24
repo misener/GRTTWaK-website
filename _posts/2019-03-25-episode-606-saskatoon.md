@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR5152869199
 number: 606
+spotify_episode_id: 7pSsnUP3YAN7wE8K4Lhojm
 permalink: /episode/606/
 quote: We all smelled like poo
 simplecast_episode_id: XXXX

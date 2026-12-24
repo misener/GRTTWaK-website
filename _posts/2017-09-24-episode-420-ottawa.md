@@ -6,6 +6,7 @@ episode: 20
 guid: gid://art19-episode-locator/V0/Y_LjysMXa4wfhVq7AvrjSlcOURcAXc7pFpvgVZ5YofI
 megaphone_uid: GUR1484290219
 number: 420
+spotify_episode_id: 5mqE0kS4CbFi8UHpVSbfA0
 permalink: /episode/420/
 quote: Thinking about getting stoned
 season: 4

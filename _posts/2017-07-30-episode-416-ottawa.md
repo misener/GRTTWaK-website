@@ -6,6 +6,7 @@ episode: 16
 guid: gid://art19-episode-locator/V0/vK5BN6fLpRO53YrpijZqwj68bxfDrZkUhsyqxqA7nZ0
 megaphone_uid: GUR5358209129
 number: 416
+spotify_episode_id: 2or1j2YH3T1VHdWSQD8eXq
 permalink: /episode/416/
 quote: He was puberized
 season: 4

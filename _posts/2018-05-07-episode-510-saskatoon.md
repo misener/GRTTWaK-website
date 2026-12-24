@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/JCk0Sl-bm1iKWa_HPxWLlwgYohfBr9S9bG05Sez-RLs
 megaphone_uid: GUR7107484186
 number: 510
+spotify_episode_id: 1SwrW3moZdoZxKGBIpfDMz
 permalink: /episode/510/
 quote: People are becoming fanatical about computers
 season: 5

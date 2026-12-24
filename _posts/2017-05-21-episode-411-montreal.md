@@ -6,6 +6,7 @@ episode: 11
 guid: gid://art19-episode-locator/V0/6jLDiGur4WUkZEGZtv8sivFhAikmMaaFVY46HOQM-Fg
 megaphone_uid: GUR9740900483
 number: 411
+spotify_episode_id: 0jmuB6dMYeo6eOZMjUT4Ar
 permalink: /episode/411/
 quote: Joey the Hormone
 season: 4

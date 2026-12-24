@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR5912182447
 number: 619
+spotify_episode_id: 382nPE9l9KGJW18BA6xu3R
 permalink: /episode/619/
 quote: Atomic fart blasts
 simplecast_episode_id: XXXX

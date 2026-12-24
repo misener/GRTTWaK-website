@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/zumaNvPwnNQkUg2S8zR31UXFZ2TiInUse4OLSXyMmFY
 megaphone_uid: GUR9767050200
 number: 508
+spotify_episode_id: 5jmZ1kkHFLnWEQOhlqhCoF
 permalink: /episode/508/
 quote: Your bum, my pillow
 season: 5

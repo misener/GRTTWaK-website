@@ -6,6 +6,7 @@ episode: 3
 guid: tag:soundcloud,2010:tracks/244721945
 megaphone_uid: GUR4916344993
 number: 303
+spotify_episode_id: 0pssdr6Nnk5NOaNL9bpo9M
 permalink: /episode/303/
 quote: Things to do with your menstrual blood
 season: 3

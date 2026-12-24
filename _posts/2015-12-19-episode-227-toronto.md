@@ -6,6 +6,7 @@ episode: 27
 guid: tag:soundcloud,2010:tracks/238309257
 megaphone_uid: GUR6455003042
 number: 227
+spotify_episode_id: 16EyLyWpcH7rVXy6EWJREV
 permalink: /episode/227/
 quote: Before I die, I want to have sex
 redirect_from: /2015/12/episode-227-before-i-die-i-want-to-have-sex-toronto/

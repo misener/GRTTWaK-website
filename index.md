@@ -3,8 +3,7 @@ layout: default
 title: Home
 ---
 
-<iframe height="480px" width="100%" frameborder="no" scrolling="no" seamless
-  src="https://player.simplecast.com/5d1adc08-3e27-4413-88fc-03d5132aa478?dark=false&show=true"></iframe>
+{% include spotify_player.html %}
 
 Listen in your [favourite podcast app](/podcast/):
 

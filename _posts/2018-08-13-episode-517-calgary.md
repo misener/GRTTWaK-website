@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/fxy8trTwnI7ru2Xk_0NGBBHljj3cWFiecVT77-WWnmQ
 megaphone_uid: GUR2212314679
 number: 517
+spotify_episode_id: 5uo2R26iCo6sPe4BrkQn12
 permalink: /episode/517/
 quote: Dear Michael Jackson
 season: 5

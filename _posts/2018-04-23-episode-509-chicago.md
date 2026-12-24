@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/twCwL8ehxj-j15QZfQcFvhrZlJ9TdeBcZLpZadbd6VE
 megaphone_uid: GUR6999925763
 number: 509
+spotify_episode_id: 04TE7weitgSDJq8OiiVHde
 permalink: /episode/509/
 quote: Technically, I'm a witch
 season: 5

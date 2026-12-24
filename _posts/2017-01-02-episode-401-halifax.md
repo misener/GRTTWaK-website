@@ -6,6 +6,7 @@ episode: 1
 guid: d9f2c3b3-0326-414c-a525-8a3aa81d32cc
 megaphone_uid: GUR3016904380
 number: 401
+spotify_episode_id: 1hzinUarZnNFilosP1XcqW
 permalink: /episode/401/
 quote: God bless Green Day and Danny Williams
 season: 4

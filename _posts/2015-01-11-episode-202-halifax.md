@@ -5,6 +5,7 @@ episode: 2
 guid: tag:soundcloud,2010:tracks/185615804
 megaphone_uid: GUR7820377557
 number: 202
+spotify_episode_id: 1na7PkZHNRwCov7IsawtQq
 permalink: /episode/202/
 quote: My hand was all the way on her butt
 redirect_from: /2015/01/episode-202-hand-way-butt-halifax/

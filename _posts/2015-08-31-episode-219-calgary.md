@@ -6,6 +6,7 @@ episode: 19
 guid: tag:soundcloud,2010:tracks/221642145
 megaphone_uid: GUR8539579737
 number: 219
+spotify_episode_id: 6dq03iONSa54aV3F6wXh7O
 permalink: /episode/219/
 quote: Why is Dad being a bum?
 redirect_from: /2015/08/episode-219-why-is-dad-being-a-bum-calgary/

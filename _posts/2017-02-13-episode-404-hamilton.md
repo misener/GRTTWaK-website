@@ -6,6 +6,7 @@ episode: 4
 guid: 56a5a77b-c1d3-442d-8175-43a0b15bf6f0
 megaphone_uid: GUR8598805768
 number: 404
+spotify_episode_id: 1bS0FMFxHMK7EDYMJCHugK
 permalink: /episode/404/
 quote: Space yogurt
 season: 4

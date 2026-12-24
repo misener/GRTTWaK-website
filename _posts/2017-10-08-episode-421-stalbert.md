@@ -6,6 +6,7 @@ episode: 21
 guid: gid://art19-episode-locator/V0/TojviSnEaoFh1TZXb0CLECqMTTTKS2oZoR_n2kQifGk
 megaphone_uid: GUR9634546898
 number: 421
+spotify_episode_id: 37ebhvA1CNTjX6qICLhQt3
 permalink: /episode/421/
 quote: To bathe or not to bathe?
 season: 4

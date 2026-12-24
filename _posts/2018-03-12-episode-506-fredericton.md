@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/m5wB0SNA287SiQoS5m_r33e-AC2SE0bkcZ4fhlo8Rts
 megaphone_uid: GUR6131913356
 number: 506
+spotify_episode_id: 0bEphG1wIXPwdTvEQkXybp
 permalink: /episode/506/
 quote: We played strip poker and held a private séance
 season: 5

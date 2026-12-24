@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/JIKkhpR3A96vWvGjB_mv5N5z2qFLd6n16kiDhI0EkqY
 megaphone_uid: GUR5990491784
 number: 525
+spotify_episode_id: 1mPt2vXLEWOfEjhXTEKyl8
 permalink: /episode/525/
 quote: Make the bed creak
 season: 5

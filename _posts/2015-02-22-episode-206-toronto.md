@@ -5,6 +5,7 @@ episode: 6
 guid: tag:soundcloud,2010:tracks/192538011
 megaphone_uid: GUR7655617620
 number: 206
+spotify_episode_id: 0zPHez8adsVjpgaGH5BXrx
 permalink: /episode/206/
 quote: I had a mucus problem
 redirect_from: /2015/02/206-mucus-problem-toronto/

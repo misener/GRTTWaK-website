@@ -6,6 +6,7 @@ episode: 18
 guid: gid://art19-episode-locator/V0/8VNvs7NBIbSednWIWzYcoi--tG3ttaeS_qTb2rbW5q0
 megaphone_uid: GUR1774197602
 number: 418
+spotify_episode_id: 32Ns7xQGyZ8JvW1rIXwheT
 permalink: /episode/418/
 quote: Brains are better than boobs
 season: 4

@@ -5,6 +5,7 @@ episode: 15
 guid: tag:soundcloud,2010:tracks/213376083
 megaphone_uid: GUR5043080806
 number: 215
+spotify_episode_id: 0zGp9uyEKndwUYsweFBxxs
 permalink: /episode/215/
 quote: It's not a cult!
 redirect_from: /2015/07/episode-215-its-not-a-cult-detroit/

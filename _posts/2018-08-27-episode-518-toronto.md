@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/dGkYFPk4_UCD6zhKjlG31iDtXnsg8t70_DuPhTOn_Fw
 megaphone_uid: GUR1066147072
 number: 518
+spotify_episode_id: 2jES54ToP2NJK1137pqYp8
 permalink: /episode/518/
 quote: Grandma slept in her bed naked
 season: 5

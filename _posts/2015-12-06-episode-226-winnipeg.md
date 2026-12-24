@@ -6,6 +6,7 @@ episode: 26
 guid: tag:soundcloud,2010:tracks/236396808
 megaphone_uid: GUR5834996728
 number: 226
+spotify_episode_id: 5qLF3Jc47P3dIEiO4wh2vd
 permalink: /episode/226/
 quote: Wearing a cape and farting
 redirect_from: /2015/12/episode-226-wearing-a-cape-and-farting-winnipeg/

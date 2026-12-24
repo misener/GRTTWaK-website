@@ -6,6 +6,7 @@ episode: 24
 guid: 9e6ea1cf-ea4f-4e5b-a61e-359a8ac02115
 megaphone_uid: GUR4993630535
 number: 324
+spotify_episode_id: 3sqgULb1XYC9FT0dhE6Uya
 permalink: /episode/324/
 quote: I love you more than chicken hearts
 season: 3

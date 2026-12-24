@@ -6,6 +6,7 @@ episode: 2
 guid: tag:soundcloud,2010:tracks/242343414
 megaphone_uid: GUR7157912711
 number: 302
+spotify_episode_id: 5O2xMgsFTO6QKkNXPHTrHt
 permalink: /episode/302/
 quote: Everyone thinks I'm a pothead
 season: 3

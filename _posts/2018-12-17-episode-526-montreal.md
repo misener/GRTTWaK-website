@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/yPS8lTz7VV8DfV4jQW3RcgxaBm8RlP613B29l4AC6MA
 megaphone_uid: GUR7507341362
 number: 526
+spotify_episode_id: 7g1t2jhTkUCKSeGlIxoWZW
 permalink: /episode/526/
 quote: I wrecked his little heart
 season: 5

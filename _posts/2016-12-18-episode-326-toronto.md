@@ -6,6 +6,7 @@ episode: 26
 guid: dd17e624-afbd-4836-b4b0-596358b79c79
 megaphone_uid: GUR4417158551
 number: 326
+spotify_episode_id: 3yOuJ78z2uR6hlXyymnEn8
 permalink: /episode/326/
 quote: Hello there, big boy
 season: 3

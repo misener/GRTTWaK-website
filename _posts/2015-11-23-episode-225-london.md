@@ -6,6 +6,7 @@ episode: 25
 guid: tag:soundcloud,2010:tracks/234269323
 megaphone_uid: GUR6666374458
 number: 225
+spotify_episode_id: 1tdvE8mXj7x3XDR4r1AVYK
 permalink: /episode/225/
 quote: I will not attack Nicholas
 redirect_from: /2015/11/episode-225-i-will-not-attack-nicholas-london/

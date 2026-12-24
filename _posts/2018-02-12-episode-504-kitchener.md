@@ -9,6 +9,7 @@ episode_link_spotify: 36TiqSYGCXvkniU0mszPc6
 guid: gid://art19-episode-locator/V0/1WkcqT6zSx_LD2PXD_fjYISL2izzxz1YXlt-Yx4_WIw
 megaphone_uid: GUR6427596534
 number: 504
+spotify_episode_id: 36TiqSYGCXvkniU0mszPc6
 permalink: /episode/504/
 quote: My mom's heart
 season: 5

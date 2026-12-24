@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/oPuUp-9gcj6YaTrDbjcdpUekXkhnL4KQOoijPvBYEhQ
 megaphone_uid: GUR2309237937
 number: 507
+spotify_episode_id: 22SwXMNd8uuH0QcVMzAr6t
 permalink: /episode/507/
 quote: I wore my hot pants
 season: 5

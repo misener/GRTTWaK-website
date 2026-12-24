@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR5440322534
 number: 611
+spotify_episode_id: 50gr67FjD6l9nn1s9YUcTa
 permalink: /episode/611/
 quote: The worst mistake of my whole entire life
 simplecast_episode_id: XXXX

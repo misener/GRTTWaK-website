@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/IXrTWKwcWA8VG_Yo1y99OfUTUIKhFHS4fplIfY8tikk
 megaphone_uid: GUR5835504445
 number: 522
+spotify_episode_id: 7e39SL6kCatdwNoNx0KgAm
 permalink: /episode/522/
 quote: Halloween Spooktacular
 season: 5

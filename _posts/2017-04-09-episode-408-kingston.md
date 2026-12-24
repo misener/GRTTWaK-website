@@ -6,6 +6,7 @@ episode: 8
 guid: gid://art19-episode-locator/V0/DE0WxDc8CAlCS0R4JtE5ajP4LrITWYtL3LX_9Aro7CM
 megaphone_uid: GUR5320792045
 number: 408
+spotify_episode_id: 47PvEeV3im9uwah4G1L9AK
 permalink: /episode/408/
 quote: If you are lucky, you will die
 season: 4

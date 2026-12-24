@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/meQuiSTWyDqu8cHFipPE1kh2TsBPXp9uFdBN9zvlo-Y
 megaphone_uid: GUR7385092785
 number: 524
+spotify_episode_id: 7s1dN8kIy0uhA8RwUr7nmK
 permalink: /episode/524/
 quote: Farting in the bath
 season: 5

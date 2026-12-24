@@ -9,6 +9,7 @@ episode_link_spotify: 2X4ys1hqFW7GHDTN40IFu0
 guid: gid://art19-episode-locator/V0/ROdbGSOCdj6WuoLXhnhlx1EsLIQ650ZuphUo6CUUAvc
 megaphone_uid: GUR1787881673
 number: 502
+spotify_episode_id: 2X4ys1hqFW7GHDTN40IFu0
 permalink: /episode/502/
 quote: I wish I could French kiss
 season: 5

@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/MympJMNy0MN-00sSHvkXdZx6HH2aWjY_CdB9TyAx5To
 megaphone_uid: GUR6153889238
 number: 519
+spotify_episode_id: 6fF7z45dPaNZ23RK6fol2T
 permalink: /episode/519/
 quote: P.S. I only love you for your money
 season: 5

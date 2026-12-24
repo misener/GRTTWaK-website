@@ -6,6 +6,7 @@ episode: 25
 guid: 40ecca1d-03b7-4f9a-9af1-ff7ea88cfb3a
 megaphone_uid: GUR3570676810
 number: 325
+spotify_episode_id: 7Fy312AfvnCb9XyQ4Y8UgR
 permalink: /episode/325/
 quote: Search my remains for more answers
 season: 3

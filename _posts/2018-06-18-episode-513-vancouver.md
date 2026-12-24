@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/ZrOk2e804Pci5t0DeIPyi3BppGHeW2UN6WaWllITT-I
 megaphone_uid: GUR2225832590
 number: 513
+spotify_episode_id: 1jCmGvXxM9jm7TKLVlTe74
 permalink: /episode/513/
 quote: My purity ring
 season: 5

@@ -6,6 +6,7 @@ episode: 1
 guid: tag:soundcloud,2010:tracks/240255358
 megaphone_uid: GUR8498488053
 number: 301
+spotify_episode_id: 5c3tkMru4rJaVSykifioBb
 permalink: /episode/301/
 quote: Here are four jokes; three of them dirty
 season: 3

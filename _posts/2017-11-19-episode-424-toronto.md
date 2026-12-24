@@ -9,6 +9,7 @@ episode_link_spotify: 3Dbjd3VoHbAYltvUUcUWtp
 guid: gid://art19-episode-locator/V0/hJ_ZOZA2IGVtqPytW70K4TLo7en0coMCh1Kr4H3Ni1M
 megaphone_uid: GUR8352911364
 number: 424
+spotify_episode_id: 3Dbjd3VoHbAYltvUUcUWtp
 permalink: /episode/424/
 quote: You can't moose hunt for a living
 season: 4

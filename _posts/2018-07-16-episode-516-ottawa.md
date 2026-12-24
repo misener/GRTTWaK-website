@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/idzhXoIvmy_xPwo7DpnSlBIJ_EgOWXIldK2f8uxPbVo
 megaphone_uid: GUR6548910738
 number: 515
+spotify_episode_id: 6JqD8hA6gWEWm9bUXkMMeQ
 permalink: /episode/515/
 quote: Big pimpin' life goals
 season: 5

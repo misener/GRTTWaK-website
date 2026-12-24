@@ -5,6 +5,7 @@ episode: 18
 guid: tag:soundcloud,2010:tracks/219593117
 megaphone_uid: GUR1747882856
 number: 218
+spotify_episode_id: 4sBg0v1U7VfJ7GRPijS5xx
 permalink: /episode/218/
 quote: Be careful of anyone named Trina
 redirect_from: /2015/08/episode-218-be-careful-of-anyone-named-trina-st-johns/

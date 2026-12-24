@@ -6,6 +6,7 @@ episode: 10
 guid: 79bc7101-1f68-4a0e-8008-98cfeb9dc073
 megaphone_uid: GUR5809023688
 number: 310
+spotify_episode_id: 7Hr4MnRmsYvDVx1DJ3Xf3D
 permalink: /episode/310/
 quote: I would totally date you if I wasn't you
 season: 3

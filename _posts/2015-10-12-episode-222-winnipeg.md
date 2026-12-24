@@ -6,6 +6,7 @@ episode: 22
 guid: tag:soundcloud,2010:tracks/227970125
 megaphone_uid: GUR1540667936
 number: 222
+spotify_episode_id: 12mOztbxjvzUfmWJnVQIA5
 permalink: /episode/222/
 quote: A couple of popped-out eyeballs
 redirect_from: /2015/10/episode-222/

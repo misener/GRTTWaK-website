@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR2408411670
 number: 616
+spotify_episode_id: 2LK8ITCg0JQa1c3L2nqomg
 permalink: /episode/616/
 quote: A burning furnace of hatred
 simplecast_episode_id: XXXX

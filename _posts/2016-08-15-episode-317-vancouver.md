@@ -6,6 +6,7 @@ episode: 17
 guid: 181ffeac-9bed-4855-912f-cfb78d16a880
 megaphone_uid: GUR4714450277
 number: 317
+spotify_episode_id: 5g9M9Q54uI93cL6ckOIaNE
 permalink: /episode/317/
 quote: My love floats lonely as a feather
 season: 3

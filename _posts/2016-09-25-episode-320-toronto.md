@@ -6,6 +6,7 @@ episode: 20
 guid: d2a97e3c-ff37-46c2-bb9e-d3a774d1409d
 megaphone_uid: GUR8521922321
 number: 320
+spotify_episode_id: 02A13kZkrGDsQGb1dChaVN
 permalink: /episode/320/
 quote: Stages of horniness
 season: 3

@@ -9,6 +9,7 @@ episode_link_spotify: null
 guid: gid://art19-episode-locator/V0/jx23M7dU1BMHeQ5zEKnu7p6ICLPS5gGAiho_IwuYUgc
 megaphone_uid: GUR6583619494
 number: 520
+spotify_episode_id: 7hfvGY3bIrrqppDtRxCZ8u
 permalink: /episode/520/
 quote: A virginal sex goddess
 season: 5

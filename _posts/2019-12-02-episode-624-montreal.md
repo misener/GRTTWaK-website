@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR3150767809
 number: 624
+spotify_episode_id: 36nn0gCPkz1SjWmcLMQcbT
 permalink: /episode/624/
 quote: I'm writing this stark naked
 simplecast_episode_id: XXXX

@@ -6,6 +6,7 @@ episode: 15
 guid: gid://art19-episode-locator/V0/9Mnoa8xwgMMDmnqdLXGmLJ7yW1oJvhxBh15XaEheUps
 megaphone_uid: GUR9600441301
 number: 415
+spotify_episode_id: 1pKQydO84gSENkB0O4mu6g
 permalink: /episode/415/
 quote: Single and ready to mingle
 season: 4

@@ -5,6 +5,7 @@ episode: 14
 guid: tag:soundcloud,2010:tracks/211370370
 megaphone_uid: GUR9337243649
 number: 214
+spotify_episode_id: 6T040H02O7kcGhSLP1AGx2
 permalink: /episode/214/
 quote: Someone pooed in the pool
 redirect_from: /2015/06/214-lets-talk-about-sex-i-havent-had-it-toronto/

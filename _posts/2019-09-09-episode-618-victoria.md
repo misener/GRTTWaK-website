@@ -7,6 +7,7 @@ episode_link_radiopublic: null
 episode_link_spotify: null
 megaphone_uid: GUR4332422327
 number: 618
+spotify_episode_id: 2YLJ0T6LzwpO8Z34ItE3za
 permalink: /episode/618/
 quote: Hottie Hunter
 simplecast_episode_id: XXXX
