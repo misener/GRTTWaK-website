@@ -8,7 +8,7 @@ The Jekyll website for *Grownups Read Things They Wrote as Kids* (GRTTWaK): a li
 
 ## Build, serve and deploy
 
-Needs Ruby 3.4 (`.ruby-version`); macOS's system Ruby is too old.
+Needs Ruby 3.4; macOS's system Ruby is too old. `.ruby-version` matches the version preinstalled in Cloudflare's build image, because any other version adds several minutes of compiling to each deploy.
 
 ```sh
 bundle install
@@ -18,11 +18,11 @@ bundle exec jekyll build      # writes to _site/ (gitignored)
 
 There are no tests or linters.
 
-The site is hosted on Cloudflare as an assets-only Worker (Workers Static Assets, not Pages). `wrangler.jsonc` configures it and `npx wrangler deploy` uploads `_site/`. `_glynn.yml` is left over from old FTP hosting.
+The site is hosted on Cloudflare as an assets-only Worker (Workers Static Assets, not Pages). `wrangler.jsonc` configures it, including the custom domain. **Every push to `production` deploys the live site** through Workers Builds, which runs `bundle exec jekyll build` and `npx wrangler@4 deploy`. The Worker is `grttwak-website`, in the GRTTWaK Cloudflare account (not the Bumper one). `_glynn.yml` is left over from old FTP hosting.
 
 - Jekyll copies root files that don't start with `_` or `.` into `_site/`, so they get published. Add anything that isn't part of the site to `exclude` in `_config.yml`.
 - `_redirects` holds Cloudflare redirect rules. It only reaches `_site/` because `_config.yml` lists it under `include`.
-- Cloudflare rejects assets over 25 MiB. The CBC MP3s in `mp3/cbc/` are over that, so they are excluded from the build and served from R2. `_redirects` keeps their old URLs working.
+- Cloudflare rejects assets over 25 MiB. The CBC MP3s in `mp3/cbc/` are over that, so they are excluded from the build and served from the R2 bucket `grttwak-media` at `media.grownupsreadthingstheywroteaskids.com/cbc/`. `_redirects` keeps their old URLs working.
 
 ## Branches
 

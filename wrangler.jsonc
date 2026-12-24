@@ -2,6 +2,9 @@
   "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
   "name": "grttwak-website",
   "compatibility_date": "2026-12-23",
+  "routes": [
+    { "pattern": "grownupsreadthingstheywroteaskids.com", "custom_domain": true }
+  ],
   // Static site only: there is no Worker script
   "assets": {
     "directory": "./_site",
