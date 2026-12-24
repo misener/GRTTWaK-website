@@ -26,9 +26,7 @@ The site is hosted on Cloudflare as an assets-only Worker (Workers Static Assets
 
 ## Branches
 
-- `production` is the working branch and is ahead of `gh-pages`.
-- `gh-pages` is the GitHub default branch. It hasn't been updated since 2022.
-- `productin` is a misspelled leftover.
+`production` is the default and only branch. Pushing to it deploys the live site.
 
 ## How content is wired
 
