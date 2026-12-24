@@ -44,4 +44,5 @@ The site is hosted on Cloudflare as an assets-only Worker (Workers Static Assets
 - **Legacy URLs** are kept working with `redirect_from` lists in front matter (e.g. `events.md`, `podcast/index.html`). Preserve these when editing.
 - `_data/cbc-episodes.yml` lists the 2014 CBC radio episodes, with MP3s under `mp3/cbc/`.
 - **Styles** are plain CSS in `public/css/` (`poole.css`, `hyde.css`, `syntax.css`). `css/main.scss` and `_sass/` still compile, but no page links to the result, so edits there have no effect.
-- Site-wide `<head>` (fonts, Tito, analytics/tracking snippets) lives in `_includes/head.html`. The sidebar nav is hard-coded in `_includes/sidebar.html`.
+- Analytics are Cloudflare Web Analytics. Cloudflare adds the script to pages as it serves them, so there's nothing in this repo and it doesn't show up in local previews or plain `curl` requests.
+- Site-wide `<head>` (fonts, Tito, social tags) lives in `_includes/head.html`. The sidebar nav is hard-coded in `_includes/sidebar.html`.
