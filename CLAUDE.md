@@ -18,7 +18,7 @@ bundle exec jekyll build      # writes to _site/ (gitignored)
 
 There are no tests or linters.
 
-The site is hosted on Cloudflare as an assets-only Worker (Workers Static Assets, not Pages). `wrangler.jsonc` configures it, including the custom domain. **Every push to `production` deploys the live site** through Workers Builds, which runs `bundle exec jekyll build` and `npx wrangler@4 deploy`. The Worker is `grttwak-website`, in the GRTTWaK Cloudflare account (not the Bumper one). `_glynn.yml` is left over from old FTP hosting.
+The site is hosted on Cloudflare as an assets-only Worker (Workers Static Assets, not Pages). `wrangler.jsonc` configures it, including the custom domain. **Every push to `production` deploys the live site** through Workers Builds, which runs `bundle exec jekyll build` and `npx wrangler@4 deploy`. The Worker is `grttwak-website`, in the GRTTWaK Cloudflare account (not the Bumper one).
 
 - Jekyll copies root files that don't start with `_` or `.` into `_site/`, so they get published. Add anything that isn't part of the site to `exclude` in `_config.yml`.
 - `_redirects` holds Cloudflare redirect rules. It only reaches `_site/` because `_config.yml` lists it under `include`.
